@@ -10,7 +10,7 @@
 <title>emacs 同步微信消息数量 | sincebyte</title>
 
 <meta name="generator" content="Hugo Eureka 0.9.3" />
-<link rel="stylesheet" href="../../css/eureka.min.a600ae5c5222567c3e4c9da648e18055528899bea2e88bb7de0ada4df8c00186d9081393c932f33a041c643c7a895db7.css">
+<link rel="stylesheet" href="../../css/eureka.min.2249030e0c71acb25e1ca33676512ae2ca5acd79884a413e95371b5b21585fa28e91ee4923f1f7082ed447f05decc5f7.css">
 <script defer src="../../js/eureka.min.e8043b71b627e3cfd9b2a5de56adf007f5af83dee672ca0c186aa2e29a10d6f648632064d0c00b2fa4d1b11e0f196af3.js"></script>
 
 
@@ -102,6 +102,297 @@
   })();
 </script>
 <noscript><style>html body { visibility: visible !important; }</style></noscript>
+
+<script>
+  
+  document.addEventListener("DOMContentLoaded", function () {
+    var search = document.getElementById("search");
+    if (!search) return;
+
+    var LOCK = "data-pf-autoloading";
+    var THRESHOLD = 120; 
+    var scheduled = false;
+
+    function getDrawer() {
+      return search.querySelector(".pagefind-ui__drawer");
+    }
+
+    function loadMoreIfNeeded() {
+      var drawer = getDrawer();
+      if (!drawer || drawer.getAttribute(LOCK) === "1") return;
+
+      var remain =
+        drawer.scrollHeight - drawer.scrollTop - drawer.clientHeight;
+      if (remain > THRESHOLD) return;
+
+      var btn = drawer.querySelector(".pagefind-ui__button");
+      if (!btn || btn.disabled) return;
+
+      var before = drawer.querySelectorAll(".pagefind-ui__result").length;
+      drawer.setAttribute(LOCK, "1");
+      btn.click();
+
+      
+      
+      var started = Date.now();
+      (function waitForResults() {
+        if (!document.body.contains(drawer)) return;
+        var now = drawer.querySelectorAll(".pagefind-ui__result").length;
+        var changed = now !== before;
+        if (!changed && Date.now() - started < 2000) {
+          window.requestAnimationFrame(waitForResults);
+          return;
+        }
+        drawer.removeAttribute(LOCK);
+        if (changed) loadMoreIfNeeded();
+      })();
+    }
+
+    function scheduleCheck() {
+      if (scheduled) return;
+      scheduled = true;
+      window.requestAnimationFrame(function () {
+        scheduled = false;
+        loadMoreIfNeeded();
+      });
+    }
+
+    
+    new MutationObserver(scheduleCheck).observe(search, {
+      childList: true,
+      subtree: true,
+    });
+
+    
+    document.addEventListener(
+      "scroll",
+      function (e) {
+        var t = e.target;
+        if (t && t.classList && t.classList.contains("pagefind-ui__drawer")) {
+          scheduleCheck();
+        }
+      },
+      true
+    );
+
+    
+    document.addEventListener(
+      "wheel",
+      function (e) {
+        var drawer = getDrawer();
+        if (!drawer) return;
+        if (drawer.classList.contains("pf-collapsed")) return;
+        if (window.getComputedStyle(drawer).display === "none") return;
+        if (!search.contains(e.target)) return;
+
+        var maxScroll = drawer.scrollHeight - drawer.clientHeight;
+        var canScroll = maxScroll > 1;
+        var atBottom = drawer.scrollTop >= maxScroll - 2;
+        var atTop = drawer.scrollTop <= 2;
+        var goingDown = e.deltaY > 0;
+        var btn = drawer.querySelector(".pagefind-ui__button");
+
+        
+        
+        if (drawer.contains(e.target)) {
+          if (canScroll) {
+            if ((goingDown && atBottom) || (!goingDown && atTop)) {
+              e.preventDefault();
+              scheduleCheck();
+            }
+          } else if (btn) {
+            e.preventDefault();
+            scheduleCheck();
+          }
+          return;
+        }
+
+        
+        if (canScroll) {
+          e.preventDefault();
+          var delta = e.deltaY;
+          if (e.deltaMode === 1) delta *= 16;
+          else if (e.deltaMode === 2) delta *= drawer.clientHeight;
+          drawer.scrollTop += delta;
+          scheduleCheck();
+        } else if (btn) {
+          e.preventDefault();
+          scheduleCheck();
+        }
+      },
+      { passive: false, capture: true }
+    );
+
+    
+    document.addEventListener(
+      "click",
+      function (e) {
+        if (search.contains(e.target)) return;
+        var drawer = getDrawer();
+        if (drawer) drawer.classList.add("pf-collapsed");
+      },
+      true
+    );
+
+    
+    search.addEventListener("focusin", function (e) {
+      if (e.target && e.target.tagName === "INPUT" && e.target.value) {
+        var drawer = getDrawer();
+        if (drawer) drawer.classList.remove("pf-collapsed");
+      }
+    });
+    search.addEventListener("input", function () {
+      var drawer = getDrawer();
+      if (drawer) drawer.classList.remove("pf-collapsed");
+    });
+  });
+</script>
+
+<script>
+  
+  document.addEventListener("DOMContentLoaded", function () {
+    var btn = document.getElementById("lightDarkMode");
+    if (!btn) return;
+
+    function isDark() {
+      return document.documentElement.classList.contains("dark");
+    }
+
+    function setIcon(name) {
+      var icon = btn.firstElementChild;
+      if (!icon) return;
+      var old = icon.getAttribute("data-icon");
+      if (old) icon.classList.remove("fa-" + old);
+      icon.setAttribute("data-icon", name);
+      icon.classList.add("fa-" + name);
+    }
+
+    function applyMode(mode) {
+      var iconName = mode === "Dark" ? "moon" : "sun";
+      if (typeof window.switchMode === "function") {
+        var returned = window.switchMode(mode);
+        if (returned) iconName = returned;
+      } else if (mode === "Dark") {
+        document.documentElement.classList.add("dark");
+      } else {
+        document.documentElement.classList.remove("dark");
+      }
+      setIcon(iconName);
+      try {
+        localStorage.setItem("lightDarkMode", mode);
+      } catch (e) {}
+    }
+
+    
+    setIcon(isDark() ? "moon" : "sun");
+
+    btn.addEventListener("click", function (e) {
+      e.preventDefault();
+      e.stopPropagation();
+      applyMode(isDark() ? "Light" : "Dark");
+    });
+  });
+</script>
+
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    var reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+    function buildSplash(inner) {
+      var ns = "http://www.w3.org/2000/svg";
+      var colors = ["#59b8be", "#9ccfe5", "#edc685"];
+      for (var layer = 0; layer < 6; layer++) {
+        var svg = document.createElementNS(ns, "svg");
+        svg.classList.add("tilt-3d__splash");
+        svg.setAttribute("viewBox", "0 0 1000 713");
+        svg.setAttribute("aria-hidden", "true");
+        svg.style.transform = "translateZ(" + (8 + layer * 7) + "px)";
+        svg.style.opacity = 0.92 - layer * 0.11;
+
+        [-1, 1].forEach(function (side) {
+          var group = document.createElementNS(ns, "g");
+          group.style.setProperty("--period", (2 + Math.random() * 1.7) + "s");
+          group.style.setProperty("--phase", (-Math.random() * 4) + "s");
+          var paths = ["", "", ""];
+          for (var i = 0; i < 4; i++) {
+            
+            var x, y;
+            if (i < 2) {
+              var bottomSlot = i * 6 + layer;
+              var alongBottom = Math.sqrt((bottomSlot + Math.random()) / 12);
+              x = 500 + side * alongBottom * 525;
+              y = 656 + layer * 4 + Math.random() * 42;
+            } else {
+              var sideSlot = (i - 2) * 6 + (5 - layer);
+              var alongSide = (sideSlot + Math.random()) / 12;
+              x = 500 + side * (470 + Math.random() * 96);
+              y = 655 - Math.pow(alongSide, 1.35) * 575;
+            }
+            var radius = 9 + layer * 1.8 + Math.random() * 3;
+            var angle = Math.random() * Math.PI * 2;
+            var color = Math.random() < 0.12 ? 2 : i % 2;
+            for (var vertex = 0; vertex < 3; vertex++) {
+              var theta = angle + vertex * Math.PI * 2 / 3;
+              paths[color] += (vertex === 0 ? "M" : "L") + (x + radius * Math.cos(theta)).toFixed(2) + " " +
+                (y + radius * Math.sin(theta)).toFixed(2);
+            }
+            paths[color] += "Z";
+          }
+          paths.forEach(function (shape, index) {
+            var path = document.createElementNS(ns, "path");
+            path.setAttribute("d", shape);
+            path.setAttribute("fill", colors[index]);
+            group.appendChild(path);
+          });
+          svg.appendChild(group);
+        });
+        inner.appendChild(svg);
+      }
+    }
+    document.querySelectorAll(".tilt-3d").forEach(function (frame) {
+      var inner = frame.querySelector(".tilt-3d__inner");
+      buildSplash(inner);
+      var pending = null;
+      var visible = true;
+      var x, y;
+
+      function render() {
+        pending = null;
+        var box = frame.getBoundingClientRect();
+        if (!box.width || !box.height) return;
+        var horizontal = Math.max(-1, Math.min(1, 2 * (x - box.left) / box.width - 1));
+        var vertical = Math.max(-1, Math.min(1, 2 * (y - box.top) / box.height - 1));
+        var shift = reducedMotion.matches ? 0 : horizontal * 9;
+        var pitch = -vertical * (reducedMotion.matches ? 8 : 24);
+        var yaw = horizontal * (reducedMotion.matches ? 12 : 28);
+        inner.style.transform = "translateX(" + shift.toFixed(1) + "px) rotateX(" +
+          pitch.toFixed(2) + "deg) rotateY(" + yaw.toFixed(2) + "deg)";
+      }
+
+      function reset() {
+        cancelAnimationFrame(pending);
+        pending = null;
+        inner.style.removeProperty("transform");
+      }
+
+      new IntersectionObserver(function (entries) {
+        visible = entries[entries.length - 1].isIntersecting;
+        frame.classList.toggle("is-visible", visible);
+        if (!visible) reset();
+      }).observe(frame);
+
+      document.addEventListener("pointermove", function (event) {
+        if (!visible || event.pointerType === "touch") return;
+        x = event.clientX;
+        y = event.clientY;
+        if (pending === null) pending = requestAnimationFrame(render);
+      }, { passive: true });
+      document.documentElement.addEventListener("pointerleave", reset);
+      document.addEventListener("pointercancel", reset);
+      window.addEventListener("blur", reset);
+      reducedMotion.addEventListener("change", reset);
+    });
+  });
+</script>
 
 
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-JG65ZRWWHN"></script>
