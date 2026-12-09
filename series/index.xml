@@ -2,12 +2,12 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>series on sincebyte</title>
-    <link>http://localhost:1319/series/</link>
+    <link>https://sincebyte.github.io/series/</link>
     <description>Recent content in series on sincebyte</description>
     <generator>Hugo</generator>
     <language>zh-CN</language>
     <copyright>&amp;copy; 2026 sincebyte
 </copyright>
-    <atom:link href="http://localhost:1319/series/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://sincebyte.github.io/series/index.xml" rel="self" type="application/rss+xml" />
   </channel>
 </rss>

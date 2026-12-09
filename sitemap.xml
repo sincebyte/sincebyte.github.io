@@ -2,284 +2,284 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>http://localhost:1319/</loc>
+    <loc>https://sincebyte.github.io/</loc>
     <lastmod>2026-12-08T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/about/</loc>
+    <loc>https://sincebyte.github.io/about/</loc>
     <lastmod>2026-12-08T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/posts/</loc>
+    <loc>https://sincebyte.github.io/posts/</loc>
     <lastmod>2026-09-03T11:30:51+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/posts/%E6%9C%AC%E5%9C%B0%E8%AF%AD%E9%9F%B3%E8%BD%AC%E6%96%87%E5%AD%97_localaudiostt/</loc>
+    <loc>https://sincebyte.github.io/posts/%E6%9C%AC%E5%9C%B0%E8%AF%AD%E9%9F%B3%E8%BD%AC%E6%96%87%E5%AD%97_localaudiostt/</loc>
     <lastmod>2026-09-03T11:30:51+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/posts/practical-cypress-e2e-test/</loc>
+    <loc>https://sincebyte.github.io/posts/practical-cypress-e2e-test/</loc>
     <lastmod>2026-08-06T17:09:18+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/tags/java/</loc>
+    <loc>https://sincebyte.github.io/tags/java/</loc>
     <lastmod>2026-07-23T17:05:32+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/posts/java-nio/</loc>
+    <loc>https://sincebyte.github.io/posts/java-nio/</loc>
     <lastmod>2026-07-23T17:05:32+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/tags/</loc>
+    <loc>https://sincebyte.github.io/tags/</loc>
     <lastmod>2026-07-23T17:05:32+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/posts/eglot-for-java/</loc>
+    <loc>https://sincebyte.github.io/posts/eglot-for-java/</loc>
     <lastmod>2026-07-18T16:08:04+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/tags/emacs/</loc>
+    <loc>https://sincebyte.github.io/tags/emacs/</loc>
     <lastmod>2026-07-18T16:08:04+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/posts/%E5%A4%A7%E7%96%86%E6%97%A0%E4%BA%BA%E6%9C%BA%E5%B7%A1%E6%A3%80%E5%B9%B3%E5%8F%B0%E6%8A%80%E6%9C%AF%E6%9E%B6%E6%9E%84%E4%B8%8E%E5%AE%9E%E8%B7%B5/</loc>
+    <loc>https://sincebyte.github.io/posts/%E5%A4%A7%E7%96%86%E6%97%A0%E4%BA%BA%E6%9C%BA%E5%B7%A1%E6%A3%80%E5%B9%B3%E5%8F%B0%E6%8A%80%E6%9C%AF%E6%9E%B6%E6%9E%84%E4%B8%8E%E5%AE%9E%E8%B7%B5/</loc>
     <lastmod>2026-07-13T16:16:57+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/posts/org-table-shrink/</loc>
+    <loc>https://sincebyte.github.io/posts/org-table-shrink/</loc>
     <lastmod>2026-05-22T10:16:10+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/tags/org-mode/</loc>
+    <loc>https://sincebyte.github.io/tags/org-mode/</loc>
     <lastmod>2026-05-22T10:16:10+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/tags/ai/</loc>
+    <loc>https://sincebyte.github.io/tags/ai/</loc>
     <lastmod>2026-05-20T16:59:42+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/posts/hugging-facellamacpp-usage/</loc>
+    <loc>https://sincebyte.github.io/posts/hugging-facellamacpp-usage/</loc>
     <lastmod>2026-05-20T16:59:42+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/posts/tramp-rpc-intro/</loc>
+    <loc>https://sincebyte.github.io/posts/tramp-rpc-intro/</loc>
     <lastmod>2026-05-11T14:44:52+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/posts/llamacpp-run-gemma-4/</loc>
+    <loc>https://sincebyte.github.io/posts/llamacpp-run-gemma-4/</loc>
     <lastmod>2026-04-07T11:46:33+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/posts/java-dev-work-flow/</loc>
+    <loc>https://sincebyte.github.io/posts/java-dev-work-flow/</loc>
     <lastmod>2026-04-03T15:30:59+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/posts/agent-shell-cursor-agent-cli/</loc>
+    <loc>https://sincebyte.github.io/posts/agent-shell-cursor-agent-cli/</loc>
     <lastmod>2026-04-02T20:19:14+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/posts/emacs_%E5%88%87%E6%8D%A2%E7%B3%BB%E7%BB%9F%E8%BE%93%E5%85%A5%E6%B3%95/</loc>
+    <loc>https://sincebyte.github.io/posts/emacs_%E5%88%87%E6%8D%A2%E7%B3%BB%E7%BB%9F%E8%BE%93%E5%85%A5%E6%B3%95/</loc>
     <lastmod>2026-01-01T21:14:51+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/tags/hammerspoon/</loc>
+    <loc>https://sincebyte.github.io/tags/hammerspoon/</loc>
     <lastmod>2026-01-01T21:14:51+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/posts/aider_usage/</loc>
+    <loc>https://sincebyte.github.io/posts/aider_usage/</loc>
     <lastmod>2025-12-23T13:46:56+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/tags/doom/</loc>
+    <loc>https://sincebyte.github.io/tags/doom/</loc>
     <lastmod>2025-10-06T17:48:10+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/posts/neoemacs-face/</loc>
+    <loc>https://sincebyte.github.io/posts/neoemacs-face/</loc>
     <lastmod>2025-10-06T17:48:10+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/posts/java-caffeine-%E9%AB%98%E6%80%A7%E8%83%BD%E6%9C%AC%E5%9C%B0%E7%BC%93%E5%AD%98/</loc>
+    <loc>https://sincebyte.github.io/posts/java-caffeine-%E9%AB%98%E6%80%A7%E8%83%BD%E6%9C%AC%E5%9C%B0%E7%BC%93%E5%AD%98/</loc>
     <lastmod>2025-07-22T16:19:25+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/posts/tdengine_tsdb_tutorial/</loc>
+    <loc>https://sincebyte.github.io/posts/tdengine_tsdb_tutorial/</loc>
     <lastmod>2025-06-16T17:21:06+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/posts/mqtt-usage/</loc>
+    <loc>https://sincebyte.github.io/posts/mqtt-usage/</loc>
     <lastmod>2025-05-16T11:03:03+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/posts/jeecgboot-%E4%BD%8E%E4%BB%A3%E7%A0%81%E5%B9%B3%E5%8F%B0ii/</loc>
+    <loc>https://sincebyte.github.io/posts/jeecgboot-%E4%BD%8E%E4%BB%A3%E7%A0%81%E5%B9%B3%E5%8F%B0ii/</loc>
     <lastmod>2025-04-23T11:16:08+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/tags/postgres/</loc>
+    <loc>https://sincebyte.github.io/tags/postgres/</loc>
     <lastmod>2025-04-23T11:16:08+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/posts/jeecgboot-%E4%BD%8E%E4%BB%A3%E7%A0%81%E5%B9%B3%E5%8F%B0/</loc>
+    <loc>https://sincebyte.github.io/posts/jeecgboot-%E4%BD%8E%E4%BB%A3%E7%A0%81%E5%B9%B3%E5%8F%B0/</loc>
     <lastmod>2025-03-04T16:14:12+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/tags/maven/</loc>
+    <loc>https://sincebyte.github.io/tags/maven/</loc>
     <lastmod>2025-03-04T16:14:12+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/tags/macos/</loc>
+    <loc>https://sincebyte.github.io/tags/macos/</loc>
     <lastmod>2024-12-29T14:12:48+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/tags/rime/</loc>
+    <loc>https://sincebyte.github.io/tags/rime/</loc>
     <lastmod>2024-12-29T14:12:48+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/posts/rime-input-method/</loc>
+    <loc>https://sincebyte.github.io/posts/rime-input-method/</loc>
     <lastmod>2024-12-29T14:12:48+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/tags/garmin/</loc>
+    <loc>https://sincebyte.github.io/tags/garmin/</loc>
     <lastmod>2024-11-28T20:06:57+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/posts/garmin-to-emacs/</loc>
+    <loc>https://sincebyte.github.io/posts/garmin-to-emacs/</loc>
     <lastmod>2024-11-28T20:06:57+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/posts/emacs-wechat-msg-count/</loc>
+    <loc>https://sincebyte.github.io/posts/emacs-wechat-msg-count/</loc>
     <lastmod>2024-10-05T17:23:00+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/tags/org/</loc>
+    <loc>https://sincebyte.github.io/tags/org/</loc>
     <lastmod>2024-10-05T17:23:00+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/tags/wechat/</loc>
+    <loc>https://sincebyte.github.io/tags/wechat/</loc>
     <lastmod>2024-10-05T17:23:00+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/posts/emacs-patches/</loc>
+    <loc>https://sincebyte.github.io/posts/emacs-patches/</loc>
     <lastmod>2024-09-08T07:43:56+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/tags/python/</loc>
+    <loc>https://sincebyte.github.io/tags/python/</loc>
     <lastmod>2024-08-07T15:12:28+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/posts/yolo-v8/</loc>
+    <loc>https://sincebyte.github.io/posts/yolo-v8/</loc>
     <lastmod>2024-08-07T15:12:28+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/posts/h2-usage/</loc>
+    <loc>https://sincebyte.github.io/posts/h2-usage/</loc>
     <lastmod>2024-07-02T19:10:57+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/posts/sentinel-usage/</loc>
+    <loc>https://sincebyte.github.io/posts/sentinel-usage/</loc>
     <lastmod>2024-06-29T17:16:49+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/posts/ftp-resume-transfer/</loc>
+    <loc>https://sincebyte.github.io/posts/ftp-resume-transfer/</loc>
     <lastmod>2024-06-25T16:28:49+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/posts/emacs-tramp/</loc>
+    <loc>https://sincebyte.github.io/posts/emacs-tramp/</loc>
     <lastmod>2024-06-13T22:02:18+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/tags/lsp-java/</loc>
+    <loc>https://sincebyte.github.io/tags/lsp-java/</loc>
     <lastmod>2024-06-13T22:02:18+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/tags/tramp/</loc>
+    <loc>https://sincebyte.github.io/tags/tramp/</loc>
     <lastmod>2024-06-13T22:02:18+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/tags/obs/</loc>
+    <loc>https://sincebyte.github.io/tags/obs/</loc>
     <lastmod>2024-05-19T12:59:37+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/posts/obs-usage/</loc>
+    <loc>https://sincebyte.github.io/posts/obs-usage/</loc>
     <lastmod>2024-05-19T12:59:37+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/tags/video/</loc>
+    <loc>https://sincebyte.github.io/tags/video/</loc>
     <lastmod>2024-05-19T12:59:37+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/tags/docker/</loc>
+    <loc>https://sincebyte.github.io/tags/docker/</loc>
     <lastmod>2024-05-15T14:43:56+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/posts/docker-compose-usage/</loc>
+    <loc>https://sincebyte.github.io/posts/docker-compose-usage/</loc>
     <lastmod>2024-05-15T14:43:56+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/posts/org-clock/</loc>
+    <loc>https://sincebyte.github.io/posts/org-clock/</loc>
     <lastmod>2024-04-06T19:30:20+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/posts/deferredresult-%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97/</loc>
+    <loc>https://sincebyte.github.io/posts/deferredresult-%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97/</loc>
     <lastmod>2024-02-19T14:24:03+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/posts/python-env/</loc>
+    <loc>https://sincebyte.github.io/posts/python-env/</loc>
     <lastmod>2024-01-20T15:14:34+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/posts/python-basic-useage-inneoemacs/</loc>
+    <loc>https://sincebyte.github.io/posts/python-basic-useage-inneoemacs/</loc>
     <lastmod>2023-12-01T19:26:59+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/tags/windows/</loc>
+    <loc>https://sincebyte.github.io/tags/windows/</loc>
     <lastmod>2023-10-27T10:56:16+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/posts/windows-autohotkey-setting/</loc>
+    <loc>https://sincebyte.github.io/posts/windows-autohotkey-setting/</loc>
     <lastmod>2023-10-27T10:56:16+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/posts/maven-%E9%A1%B9%E7%9B%AE%E9%AA%A8%E6%9E%B6/</loc>
+    <loc>https://sincebyte.github.io/posts/maven-%E9%A1%B9%E7%9B%AE%E9%AA%A8%E6%9E%B6/</loc>
     <lastmod>2023-10-22T19:53:33+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/tags/gnuplot/</loc>
+    <loc>https://sincebyte.github.io/tags/gnuplot/</loc>
     <lastmod>2023-10-20T15:59:03+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/posts/%E5%9C%A8neo-emacs%E4%B8%AD%E5%88%B6%E4%BD%9C%E8%A1%A8%E6%A0%BC%E5%92%8C%E7%BB%98%E5%9B%BE/</loc>
+    <loc>https://sincebyte.github.io/posts/%E5%9C%A8neo-emacs%E4%B8%AD%E5%88%B6%E4%BD%9C%E8%A1%A8%E6%A0%BC%E5%92%8C%E7%BB%98%E5%9B%BE/</loc>
     <lastmod>2023-10-20T15:59:03+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/tags/clickhouse/</loc>
+    <loc>https://sincebyte.github.io/tags/clickhouse/</loc>
     <lastmod>2023-10-18T20:22:20+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/posts/clickhouse-tutorial/</loc>
+    <loc>https://sincebyte.github.io/posts/clickhouse-tutorial/</loc>
     <lastmod>2023-10-18T20:22:20+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/tags/elastic-search/</loc>
+    <loc>https://sincebyte.github.io/tags/elastic-search/</loc>
     <lastmod>2023-09-13T19:50:09+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/posts/elasticsearch-part1/</loc>
+    <loc>https://sincebyte.github.io/posts/elasticsearch-part1/</loc>
     <lastmod>2023-09-13T19:50:09+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/tags/chrome/</loc>
+    <loc>https://sincebyte.github.io/tags/chrome/</loc>
     <lastmod>2023-09-07T21:26:36+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/posts/vimiumc/</loc>
+    <loc>https://sincebyte.github.io/posts/vimiumc/</loc>
     <lastmod>2023-09-07T21:26:36+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/posts/emacs-workspace/</loc>
+    <loc>https://sincebyte.github.io/posts/emacs-workspace/</loc>
     <lastmod>2023-08-29T15:46:59+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/tags/hugo/</loc>
+    <loc>https://sincebyte.github.io/tags/hugo/</loc>
     <lastmod>2023-08-21T15:01:18+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/posts/hugo-usage/</loc>
+    <loc>https://sincebyte.github.io/posts/hugo-usage/</loc>
     <lastmod>2023-08-21T15:01:18+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/tags/a7c/</loc>
+    <loc>https://sincebyte.github.io/tags/a7c/</loc>
     <lastmod>2023-08-21T08:46:42+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/posts/sony-a7c-%E5%85%A5%E9%97%A8/</loc>
+    <loc>https://sincebyte.github.io/posts/sony-a7c-%E5%85%A5%E9%97%A8/</loc>
     <lastmod>2023-08-21T08:46:42+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/tags/mac/</loc>
+    <loc>https://sincebyte.github.io/tags/mac/</loc>
     <lastmod>2023-08-18T23:49:32+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/posts/stage%E5%BF%AB%E6%8D%B7%E9%94%AE/</loc>
+    <loc>https://sincebyte.github.io/posts/stage%E5%BF%AB%E6%8D%B7%E9%94%AE/</loc>
     <lastmod>2023-08-18T23:49:32+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/posts/%E4%BD%BF%E7%94%A8d2%E7%BB%98%E5%9B%BE/</loc>
+    <loc>https://sincebyte.github.io/posts/%E4%BD%BF%E7%94%A8d2%E7%BB%98%E5%9B%BE/</loc>
     <lastmod>2023-08-14T13:46:17+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/posts/%E6%B3%9B%E5%BE%AEoa-%E8%AE%A1%E7%AE%97%E5%91%98%E5%B7%A5%E6%AF%8F%E6%9C%88%E5%BA%94%E5%87%BA%E5%8B%A4%E5%A4%A9%E6%95%B0/</loc>
+    <loc>https://sincebyte.github.io/posts/%E6%B3%9B%E5%BE%AEoa-%E8%AE%A1%E7%AE%97%E5%91%98%E5%B7%A5%E6%AF%8F%E6%9C%88%E5%BA%94%E5%87%BA%E5%8B%A4%E5%A4%A9%E6%95%B0/</loc>
     <lastmod>2023-06-12T23:10:41+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/posts/mybatis-config/</loc>
+    <loc>https://sincebyte.github.io/posts/mybatis-config/</loc>
     <lastmod>2023-06-06T20:45:01+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/posts/seata-shardingsphere1/</loc>
+    <loc>https://sincebyte.github.io/posts/seata-shardingsphere1/</loc>
     <lastmod>2023-06-06T00:07:05+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/posts/springcloud-openfegion-usage/</loc>
+    <loc>https://sincebyte.github.io/posts/springcloud-openfegion-usage/</loc>
     <lastmod>2023-02-01T15:49:19+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/tags/mysql/</loc>
+    <loc>https://sincebyte.github.io/tags/mysql/</loc>
     <lastmod>2022-09-02T17:17:09+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/posts/mysql-%E4%BB%8E%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E5%88%B0%E6%89%A7%E8%A1%8C%E8%AE%A1%E5%88%92/</loc>
+    <loc>https://sincebyte.github.io/posts/mysql-%E4%BB%8E%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E5%88%B0%E6%89%A7%E8%A1%8C%E8%AE%A1%E5%88%92/</loc>
     <lastmod>2022-09-02T17:17:09+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/posts/kafka-usage/</loc>
+    <loc>https://sincebyte.github.io/posts/kafka-usage/</loc>
     <lastmod>2022-08-17T14:12:45+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/posts/%E6%B5%8F%E8%A7%88%E5%99%A8%E8%B7%A8%E5%9F%9F%E6%9C%BA%E5%88%B6/</loc>
+    <loc>https://sincebyte.github.io/posts/%E6%B5%8F%E8%A7%88%E5%99%A8%E8%B7%A8%E5%9F%9F%E6%9C%BA%E5%88%B6/</loc>
     <lastmod>2022-07-13T09:31:21+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/posts/java-aqs%E5%8E%9F%E7%90%86%E4%B8%8E%E4%BD%BF%E7%94%A8/</loc>
+    <loc>https://sincebyte.github.io/posts/java-aqs%E5%8E%9F%E7%90%86%E4%B8%8E%E4%BD%BF%E7%94%A8/</loc>
     <lastmod>2022-06-02T15:04:54+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/posts/java-%E7%BA%BF%E7%A8%8B%E6%B1%A0/</loc>
+    <loc>https://sincebyte.github.io/posts/java-%E7%BA%BF%E7%A8%8B%E6%B1%A0/</loc>
     <lastmod>2022-05-02T10:55:03+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/posts/java-oom/</loc>
+    <loc>https://sincebyte.github.io/posts/java-oom/</loc>
     <lastmod>2023-03-29T13:11:22+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/posts/rocketmqintroduction/</loc>
+    <loc>https://sincebyte.github.io/posts/rocketmqintroduction/</loc>
     <lastmod>2023-03-29T13:11:22+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/posts/orgmodecss/</loc>
+    <loc>https://sincebyte.github.io/posts/orgmodecss/</loc>
     <lastmod>2021-03-31T13:11:22+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1319/authors/</loc>
+    <loc>https://sincebyte.github.io/authors/</loc>
   </url><url>
-    <loc>http://localhost:1319/categories/</loc>
+    <loc>https://sincebyte.github.io/categories/</loc>
   </url><url>
-    <loc>http://localhost:1319/docs/</loc>
+    <loc>https://sincebyte.github.io/docs/</loc>
   </url><url>
-    <loc>http://localhost:1319/search/</loc>
+    <loc>https://sincebyte.github.io/search/</loc>
     <priority>0.1</priority>
   </url><url>
-    <loc>http://localhost:1319/series/</loc>
+    <loc>https://sincebyte.github.io/series/</loc>
   </url><url>
-    <loc>http://localhost:1319/authors/hugo-authors/</loc>
+    <loc>https://sincebyte.github.io/authors/hugo-authors/</loc>
   </url>
 </urlset>

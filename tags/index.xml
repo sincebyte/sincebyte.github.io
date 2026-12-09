@@ -2,208 +2,208 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>标签 on sincebyte</title>
-    <link>http://localhost:1319/tags/</link>
+    <link>https://sincebyte.github.io/tags/</link>
     <description>Recent content in 标签 on sincebyte</description>
     <generator>Hugo</generator>
     <language>zh-CN</language>
     <copyright>&amp;copy; 2026 sincebyte
 </copyright>
     <lastBuildDate>Thu, 23 Jul 2026 17:05:32 +0800</lastBuildDate>
-    <atom:link href="http://localhost:1319/tags/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://sincebyte.github.io/tags/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>java</title>
-      <link>http://localhost:1319/tags/java/</link>
+      <link>https://sincebyte.github.io/tags/java/</link>
       <pubDate>Thu, 23 Jul 2026 17:05:32 +0800</pubDate>
-      <guid>http://localhost:1319/tags/java/</guid>
+      <guid>https://sincebyte.github.io/tags/java/</guid>
       <description></description>
     </item>
     <item>
       <title>emacs</title>
-      <link>http://localhost:1319/tags/emacs/</link>
+      <link>https://sincebyte.github.io/tags/emacs/</link>
       <pubDate>Sat, 18 Jul 2026 16:08:04 +0800</pubDate>
-      <guid>http://localhost:1319/tags/emacs/</guid>
+      <guid>https://sincebyte.github.io/tags/emacs/</guid>
       <description></description>
     </item>
     <item>
       <title>org-mode</title>
-      <link>http://localhost:1319/tags/org-mode/</link>
+      <link>https://sincebyte.github.io/tags/org-mode/</link>
       <pubDate>Fri, 22 May 2026 10:16:10 +0800</pubDate>
-      <guid>http://localhost:1319/tags/org-mode/</guid>
+      <guid>https://sincebyte.github.io/tags/org-mode/</guid>
       <description></description>
     </item>
     <item>
       <title>ai</title>
-      <link>http://localhost:1319/tags/ai/</link>
+      <link>https://sincebyte.github.io/tags/ai/</link>
       <pubDate>Wed, 20 May 2026 16:59:42 +0800</pubDate>
-      <guid>http://localhost:1319/tags/ai/</guid>
+      <guid>https://sincebyte.github.io/tags/ai/</guid>
       <description></description>
     </item>
     <item>
       <title>hammerspoon</title>
-      <link>http://localhost:1319/tags/hammerspoon/</link>
+      <link>https://sincebyte.github.io/tags/hammerspoon/</link>
       <pubDate>Thu, 01 Jan 2026 21:14:51 +0800</pubDate>
-      <guid>http://localhost:1319/tags/hammerspoon/</guid>
+      <guid>https://sincebyte.github.io/tags/hammerspoon/</guid>
       <description></description>
     </item>
     <item>
       <title>doom</title>
-      <link>http://localhost:1319/tags/doom/</link>
+      <link>https://sincebyte.github.io/tags/doom/</link>
       <pubDate>Mon, 06 Oct 2025 17:48:10 +0800</pubDate>
-      <guid>http://localhost:1319/tags/doom/</guid>
+      <guid>https://sincebyte.github.io/tags/doom/</guid>
       <description></description>
     </item>
     <item>
       <title>postgres</title>
-      <link>http://localhost:1319/tags/postgres/</link>
+      <link>https://sincebyte.github.io/tags/postgres/</link>
       <pubDate>Wed, 23 Apr 2025 11:16:08 +0800</pubDate>
-      <guid>http://localhost:1319/tags/postgres/</guid>
+      <guid>https://sincebyte.github.io/tags/postgres/</guid>
       <description></description>
     </item>
     <item>
       <title>maven</title>
-      <link>http://localhost:1319/tags/maven/</link>
+      <link>https://sincebyte.github.io/tags/maven/</link>
       <pubDate>Tue, 04 Mar 2025 16:14:12 +0800</pubDate>
-      <guid>http://localhost:1319/tags/maven/</guid>
+      <guid>https://sincebyte.github.io/tags/maven/</guid>
       <description></description>
     </item>
     <item>
       <title>macos</title>
-      <link>http://localhost:1319/tags/macos/</link>
+      <link>https://sincebyte.github.io/tags/macos/</link>
       <pubDate>Sun, 29 Dec 2024 14:12:48 +0800</pubDate>
-      <guid>http://localhost:1319/tags/macos/</guid>
+      <guid>https://sincebyte.github.io/tags/macos/</guid>
       <description></description>
     </item>
     <item>
       <title>rime</title>
-      <link>http://localhost:1319/tags/rime/</link>
+      <link>https://sincebyte.github.io/tags/rime/</link>
       <pubDate>Sun, 29 Dec 2024 14:12:48 +0800</pubDate>
-      <guid>http://localhost:1319/tags/rime/</guid>
+      <guid>https://sincebyte.github.io/tags/rime/</guid>
       <description></description>
     </item>
     <item>
       <title>garmin</title>
-      <link>http://localhost:1319/tags/garmin/</link>
+      <link>https://sincebyte.github.io/tags/garmin/</link>
       <pubDate>Thu, 28 Nov 2024 20:06:57 +0800</pubDate>
-      <guid>http://localhost:1319/tags/garmin/</guid>
+      <guid>https://sincebyte.github.io/tags/garmin/</guid>
       <description></description>
     </item>
     <item>
       <title>org</title>
-      <link>http://localhost:1319/tags/org/</link>
+      <link>https://sincebyte.github.io/tags/org/</link>
       <pubDate>Sat, 05 Oct 2024 17:23:00 +0800</pubDate>
-      <guid>http://localhost:1319/tags/org/</guid>
+      <guid>https://sincebyte.github.io/tags/org/</guid>
       <description></description>
     </item>
     <item>
       <title>wechat</title>
-      <link>http://localhost:1319/tags/wechat/</link>
+      <link>https://sincebyte.github.io/tags/wechat/</link>
       <pubDate>Sat, 05 Oct 2024 17:23:00 +0800</pubDate>
-      <guid>http://localhost:1319/tags/wechat/</guid>
+      <guid>https://sincebyte.github.io/tags/wechat/</guid>
       <description></description>
     </item>
     <item>
       <title>python</title>
-      <link>http://localhost:1319/tags/python/</link>
+      <link>https://sincebyte.github.io/tags/python/</link>
       <pubDate>Wed, 07 Aug 2024 15:12:28 +0800</pubDate>
-      <guid>http://localhost:1319/tags/python/</guid>
+      <guid>https://sincebyte.github.io/tags/python/</guid>
       <description></description>
     </item>
     <item>
       <title>lsp java</title>
-      <link>http://localhost:1319/tags/lsp-java/</link>
+      <link>https://sincebyte.github.io/tags/lsp-java/</link>
       <pubDate>Thu, 13 Jun 2024 22:02:18 +0800</pubDate>
-      <guid>http://localhost:1319/tags/lsp-java/</guid>
+      <guid>https://sincebyte.github.io/tags/lsp-java/</guid>
       <description></description>
     </item>
     <item>
       <title>tramp</title>
-      <link>http://localhost:1319/tags/tramp/</link>
+      <link>https://sincebyte.github.io/tags/tramp/</link>
       <pubDate>Thu, 13 Jun 2024 22:02:18 +0800</pubDate>
-      <guid>http://localhost:1319/tags/tramp/</guid>
+      <guid>https://sincebyte.github.io/tags/tramp/</guid>
       <description></description>
     </item>
     <item>
       <title>obs</title>
-      <link>http://localhost:1319/tags/obs/</link>
+      <link>https://sincebyte.github.io/tags/obs/</link>
       <pubDate>Sun, 19 May 2024 12:59:37 +0800</pubDate>
-      <guid>http://localhost:1319/tags/obs/</guid>
+      <guid>https://sincebyte.github.io/tags/obs/</guid>
       <description></description>
     </item>
     <item>
       <title>video</title>
-      <link>http://localhost:1319/tags/video/</link>
+      <link>https://sincebyte.github.io/tags/video/</link>
       <pubDate>Sun, 19 May 2024 12:59:37 +0800</pubDate>
-      <guid>http://localhost:1319/tags/video/</guid>
+      <guid>https://sincebyte.github.io/tags/video/</guid>
       <description></description>
     </item>
     <item>
       <title>docker</title>
-      <link>http://localhost:1319/tags/docker/</link>
+      <link>https://sincebyte.github.io/tags/docker/</link>
       <pubDate>Wed, 15 May 2024 14:43:56 +0800</pubDate>
-      <guid>http://localhost:1319/tags/docker/</guid>
+      <guid>https://sincebyte.github.io/tags/docker/</guid>
       <description></description>
     </item>
     <item>
       <title>windows</title>
-      <link>http://localhost:1319/tags/windows/</link>
+      <link>https://sincebyte.github.io/tags/windows/</link>
       <pubDate>Fri, 27 Oct 2023 10:56:16 +0800</pubDate>
-      <guid>http://localhost:1319/tags/windows/</guid>
+      <guid>https://sincebyte.github.io/tags/windows/</guid>
       <description></description>
     </item>
     <item>
       <title>gnuplot</title>
-      <link>http://localhost:1319/tags/gnuplot/</link>
+      <link>https://sincebyte.github.io/tags/gnuplot/</link>
       <pubDate>Fri, 20 Oct 2023 15:59:03 +0800</pubDate>
-      <guid>http://localhost:1319/tags/gnuplot/</guid>
+      <guid>https://sincebyte.github.io/tags/gnuplot/</guid>
       <description></description>
     </item>
     <item>
       <title>clickhouse</title>
-      <link>http://localhost:1319/tags/clickhouse/</link>
+      <link>https://sincebyte.github.io/tags/clickhouse/</link>
       <pubDate>Wed, 18 Oct 2023 20:22:20 +0800</pubDate>
-      <guid>http://localhost:1319/tags/clickhouse/</guid>
+      <guid>https://sincebyte.github.io/tags/clickhouse/</guid>
       <description></description>
     </item>
     <item>
       <title>elastic-search</title>
-      <link>http://localhost:1319/tags/elastic-search/</link>
+      <link>https://sincebyte.github.io/tags/elastic-search/</link>
       <pubDate>Wed, 13 Sep 2023 19:50:09 +0800</pubDate>
-      <guid>http://localhost:1319/tags/elastic-search/</guid>
+      <guid>https://sincebyte.github.io/tags/elastic-search/</guid>
       <description></description>
     </item>
     <item>
       <title>Chrome</title>
-      <link>http://localhost:1319/tags/chrome/</link>
+      <link>https://sincebyte.github.io/tags/chrome/</link>
       <pubDate>Thu, 07 Sep 2023 21:26:36 +0800</pubDate>
-      <guid>http://localhost:1319/tags/chrome/</guid>
+      <guid>https://sincebyte.github.io/tags/chrome/</guid>
       <description></description>
     </item>
     <item>
       <title>hugo</title>
-      <link>http://localhost:1319/tags/hugo/</link>
+      <link>https://sincebyte.github.io/tags/hugo/</link>
       <pubDate>Mon, 21 Aug 2023 15:01:18 +0800</pubDate>
-      <guid>http://localhost:1319/tags/hugo/</guid>
+      <guid>https://sincebyte.github.io/tags/hugo/</guid>
       <description></description>
     </item>
     <item>
       <title>a7c</title>
-      <link>http://localhost:1319/tags/a7c/</link>
+      <link>https://sincebyte.github.io/tags/a7c/</link>
       <pubDate>Mon, 21 Aug 2023 08:46:42 +0800</pubDate>
-      <guid>http://localhost:1319/tags/a7c/</guid>
+      <guid>https://sincebyte.github.io/tags/a7c/</guid>
       <description></description>
     </item>
     <item>
       <title>mac</title>
-      <link>http://localhost:1319/tags/mac/</link>
+      <link>https://sincebyte.github.io/tags/mac/</link>
       <pubDate>Fri, 18 Aug 2023 23:49:32 +0800</pubDate>
-      <guid>http://localhost:1319/tags/mac/</guid>
+      <guid>https://sincebyte.github.io/tags/mac/</guid>
       <description></description>
     </item>
     <item>
       <title>mysql</title>
-      <link>http://localhost:1319/tags/mysql/</link>
+      <link>https://sincebyte.github.io/tags/mysql/</link>
       <pubDate>Fri, 02 Sep 2022 17:17:09 +0800</pubDate>
-      <guid>http://localhost:1319/tags/mysql/</guid>
+      <guid>https://sincebyte.github.io/tags/mysql/</guid>
       <description></description>
     </item>
   </channel>

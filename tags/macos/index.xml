@@ -2,19 +2,19 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>macos on sincebyte</title>
-    <link>http://localhost:1319/tags/macos/</link>
+    <link>https://sincebyte.github.io/tags/macos/</link>
     <description>Recent content in macos on sincebyte</description>
     <generator>Hugo</generator>
     <language>zh-CN</language>
     <copyright>&amp;copy; 2026 sincebyte
 </copyright>
     <lastBuildDate>Sun, 29 Dec 2024 14:12:48 +0800</lastBuildDate>
-    <atom:link href="http://localhost:1319/tags/macos/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://sincebyte.github.io/tags/macos/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Rime Input Method</title>
-      <link>http://localhost:1319/posts/rime-input-method/</link>
+      <link>https://sincebyte.github.io/posts/rime-input-method/</link>
       <pubDate>Sun, 29 Dec 2024 14:12:48 +0800</pubDate>
-      <guid>http://localhost:1319/posts/rime-input-method/</guid>
+      <guid>https://sincebyte.github.io/posts/rime-input-method/</guid>
       <description>&lt;p&gt;Rime is a customable input method framework.Rime support various system like windos macos and linux.&lt;/p&gt;</description>
     </item>
   </channel>
