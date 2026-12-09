@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>国标视频监控与设备调度平台</title>
+<meta name="description" content="国标视频平台系统架构示意：现场视频接入、平台调度，并分发到大屏、网页、手机、平板与上级平台。">
+<link rel="stylesheet" href="./tokens.css">
+<link rel="stylesheet" href="./base.css">
+<link rel="stylesheet" href="./page.css">
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+
+<header class="mast">
+  <div class="container mast__inner">
+    <a class="mast__mark" href="#main" aria-label="视频监控平台首页">视频监控</a>
+    <nav aria-label="主导航">
+      <a href="#access-map">系统架构</a>
+      <a href="#work">页面定制</a>
+      <a href="#modules">平台功能</a>
+    </nav>
+    <a class="btn mast__act" href="#access-map">系统架构</a>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero">
+  <div class="container">
+    <div class="hero__in">
+      <div>
+        <h1>国标视频<br>接入与调度</h1>
+        <p class="lead">从固定摄像机到移动巡检终端，设备可通过 GB/T 28181、推流或拉流接入。值班人员可在同一平台看直播、查录像、处理告警。</p>
+        <div class="hero__act">
+          <a class="btn btn--primary" href="#access-map">查看系统架构</a>
+          <a class="hero__link" href="#access-map">查看系统架构 <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+    </div>
+    <figure class="hero__band">
+      <img src="./img/controlroom.jpg" alt="值班室内的监控电视墙，多路画面并排显示" width="1600" height="992" fetchpriority="high">
+      <figcaption>值班室监控墙 · 场景示意</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="map" id="access-map">
+  <div class="container">
+    <div class="sec__head">
+      <div>
+        <h2>系统架构</h2>
+      </div>
+      <p class="lead">现场设备通过国标注册、推流或拉流接入平台。视频经流媒体节点分发到指挥大屏、网页与手机、平板，也可通过国标级联传给上级平台。</p>
+    </div>
+    <figure class="map__fig">
+      <svg class="map__svg" viewBox="0 0 1200 540" role="group" aria-labelledby="map-title map-desc">
+        <title id="map-title">GB/T 28181 接入拓扑</title>
+        <desc id="map-desc">前端视频设备通过国标注册、主动推流或拉流代理接入平台，平台分发到大屏、手机和平板，并级联上级平台。</desc>
+
+        <!-- wires -->
+        <path class="wire" d="M176 43 H248 M176 131 H248 M176 219 H248 M176 307 H248 M176 395 H248 M176 483 H248"/>
+        <path class="wire--flow wire" d="M456 263 H520"/>
+        <path class="wire" d="M840 263 H872 V95 H904"/>
+        <path class="wire--flow wire" d="M840 263 H904"/>
+        <path class="wire wire--dash" d="M840 263 H872 V423 H904"/>
+
+        <!-- devices -->
+        <g class="node">
+          <rect class="box" x="0" y="12" width="176" height="62"/>
+          <text class="t-sm" x="16" y="38">无人机吊舱</text>
+          <text class="t-xs" x="16" y="58">4G / 5G 图传</text>
+        </g>
+        <g class="node">
+          <rect class="box" x="0" y="100" width="176" height="62"/>
+          <text class="t-sm" x="16" y="126">机器狗</text>
+          <text class="t-xs" x="16" y="146">巡检相机</text>
+        </g>
+        <g class="node">
+          <rect class="box" x="0" y="188" width="176" height="62"/>
+          <text class="t-sm" x="16" y="214">智能安全帽</text>
+          <text class="t-xs" x="16" y="234">第一视角</text>
+        </g>
+        <g class="node">
+          <rect class="box" x="0" y="276" width="176" height="62"/>
+          <text class="t-sm" x="16" y="302">移动布控球</text>
+          <text class="t-xs" x="16" y="322">云台与语音对讲</text>
+        </g>
+        <g class="node">
+          <rect class="box" x="0" y="364" width="176" height="62"/>
+          <text class="t-sm" x="16" y="390">移动执法终端</text>
+          <text class="t-xs" x="16" y="410">移动位置订阅</text>
+        </g>
+        <g class="node">
+          <rect class="box" x="0" y="452" width="176" height="62"/>
+          <text class="t-sm" x="16" y="478">固定枪机</text>
+          <text class="t-xs" x="16" y="498">周界与通道</text>
+        </g>
+
+        <!-- protocol band -->
+        <rect class="box--band" x="248" y="12" width="208" height="502"/>
+        <text class="t-head" x="352" y="56" text-anchor="middle">GB/T 28181</text>
+        <text class="t-mono" x="268" y="96">SIP 5060</text>
+        <text class="t-mono" x="268" y="122">RTP 30000-30500</text>
+        <text class="t-sm" x="268" y="162">注册与心跳</text>
+        <text class="t-sm" x="268" y="190">目录订阅</text>
+        <text class="t-sm" x="268" y="218">移动位置订阅</text>
+        <path class="tick" d="M268 244 H436"/>
+        <text class="t-sm" x="268" y="278">国标注册</text>
+        <text class="t-sm" x="268" y="306">主动推流</text>
+        <text class="t-sm" x="268" y="334">拉流代理</text>
+        <text class="t-xs" x="268" y="374">2016 与 2022 版本</text>
+
+        <!-- platform -->
+        <rect class="box" x="520" y="12" width="320" height="502"/>
+        <text class="t-head" x="540" y="56">视频监控平台</text>
+        <rect class="box--soft" x="540" y="80" width="136" height="96"/>
+        <text class="t-sm" x="556" y="116">设备管理</text>
+        <text class="t-xs" x="556" y="140">分组与通道</text>
+        <rect class="box--soft" x="684" y="80" width="136" height="96"/>
+        <text class="t-sm" x="700" y="116">分屏管理</text>
+        <text class="t-xs" x="700" y="140">轮巡与预案</text>
+        <rect class="box--soft" x="540" y="192" width="136" height="96"/>
+        <text class="t-sm" x="556" y="228">电子地图</text>
+        <text class="t-xs" x="556" y="252">点位与轨迹</text>
+        <rect class="box--soft" x="684" y="192" width="136" height="96"/>
+        <text class="t-sm" x="700" y="228">录像管理</text>
+        <text class="t-xs" x="700" y="252">云端与设备</text>
+        <rect class="box--soft" x="540" y="304" width="136" height="96"/>
+        <text class="t-sm" x="556" y="340">告警管理</text>
+        <text class="t-xs" x="556" y="364">语音与音频</text>
+        <rect class="box--soft" x="684" y="304" width="136" height="96"/>
+        <text class="t-sm" x="700" y="340">系统管理</text>
+        <text class="t-xs" x="700" y="364">节点与级联</text>
+        <text class="t-mono" x="540" y="452">流媒体节点</text>
+        <text class="t-mono" x="540" y="478">推流列表</text>
+        <text class="t-mono" x="684" y="452">国标级联</text>
+        <text class="t-mono" x="684" y="478">用户权限</text>
+
+        <!-- outputs -->
+        <g class="node">
+          <rect class="box" x="904" y="40" width="280" height="110"/>
+          <text class="t-sm" x="920" y="86">指挥大屏与 Web 端</text>
+          <text class="t-xs" x="920" y="110">WebRTC / FLV / HLS</text>
+        </g>
+        <g class="node">
+          <rect class="box" x="904" y="208" width="280" height="110"/>
+          <text class="t-sm" x="920" y="254">手机与平板</text>
+          <text class="t-xs" x="920" y="278">移动端查看</text>
+        </g>
+        <g class="node">
+          <rect class="box" x="904" y="360" width="280" height="110"/>
+          <text class="t-sm" x="920" y="406">上级平台</text>
+          <text class="t-xs" x="920" y="430">国标级联与目录同步</text>
+        </g>
+      </svg>
+      <ol class="map__list">
+        <li>摄像机、无人机、机器狗与移动布控设备等现场视频源</li>
+        <li>通过 GB/T 28181、主动推流或拉流代理接入</li>
+        <li>平台完成设备管理、分屏、地图、录像、告警与流媒体调度</li>
+        <li>画面分发到指挥大屏、Web、手机和平板；平台间可国标级联</li>
+      </ol>
+      <div class="map__legend">
+        <span><i class="line"></i>设备注册与信令</span>
+        <span><i></i>视频流</span>
+        <span><i class="dash"></i>级联与回传</span>
+      </div>
+      <figcaption class="visually-hidden">前端设备经 GB/T 28181、主动推流或拉流代理接入，由流媒体节点分发到大屏、手机、平板和上级平台。</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="sec work" id="work">
+  <div class="container">
+    <div class="sec__head">
+      <div>
+        <h2>页面定制</h2>
+      </div>
+      <p class="lead">刻字画示例：左侧为分组与通道，右侧为七分屏，主画面旁排列倒 L 型六格；视频画面叠加平台标识水印。</p>
+    </div>
+    <div class="fig__meta"><span>示例图说明</span><span>页面定制中的刻字画示例</span></div>
+    <div class="work__shell">
+      <div class="work__slot" data-slot="workbench" data-alt="页面定制刻字画示例：左侧设备分组与通道，右侧七分屏主画面与倒 L 型六格，画面中含视频平台水印">
+        <div class="app" data-ui>
+          <div class="app__bar">
+            <span class="app__mark">监控工作台</span>
+            <span class="app__menu" aria-hidden="true">视频监控　电子地图　设备管理　录像管理　告警管理</span>
+            <span class="app__time num">10:24</span>
+          </div>
+          <div class="app__body">
+            <aside class="app__tree">
+              <p class="app__label">设备分组</p>
+              <ul class="tree">
+                <li class="is-on">示例变电站 <em>05</em></li>
+                <li>示例线路 A <em>12</em></li>
+                <li>项目部入口 <em>08</em></li>
+                <li>移动设备 <em>07</em></li>
+              </ul>
+              <p class="app__label">通道</p>
+              <ul class="tree tree--sub">
+                <li class="is-on">布控球 01</li>
+                <li>周界枪机 02</li>
+                <li>巡检球机 03</li>
+                <li>光伏区 04</li>
+              </ul>
+            </aside>
+            <div class="app__main">
+              <div class="video-wall" role="img" aria-label="七分屏示例：一块大主画面和右侧倒 L 型六格">
+                <div class="video-tile video-tile--main"><span>通道 01 · 主画面</span><b>VIDEO PLATFORM</b></div>
+                <div class="video-tile"><span>通道 02</span></div><div class="video-tile"><span>通道 03</span></div>
+                <div class="video-tile"><span>通道 04</span></div><div class="video-tile"><span>通道 05</span></div>
+                <div class="video-tile"><span>通道 06</span></div><div class="video-tile"><span>通道 07</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec modules" id="modules">
+  <div class="container">
+    <div class="sec__head">
+      <div>
+        <h2>平台能力</h2>
+      </div>
+      <p class="lead">设备、画面、地图、录像、告警与节点统一调度，按业务需要组合。</p>
+    </div>
+    <ol class="rows">
+      <li>
+        <h3>设备管理</h3>
+        <p>国标注册、通道同步、目录订阅；按项目部、线路、站房分组。</p>
+      </li>
+      <li>
+        <h3>分屏管理</h3>
+        <p>4、9、16 画面切换，轮巡与预案；常用组合存成收藏。</p>
+      </li>
+      <li>
+        <h3>电子地图</h3>
+        <p>设备点位、人员与车辆位置、历史轨迹，点开就播。</p>
+      </li>
+      <li>
+        <h3>录像管理</h3>
+        <p>云端录像、设备录像、录像策略与不间断录像；拉流代理补上无国标的老设备。</p>
+      </li>
+      <li>
+        <h3>告警管理</h3>
+        <p>接入算法与设备告警，音频文件和语音告警下发到现场。</p>
+      </li>
+      <li>
+        <h3>系统管理</h3>
+        <p>多流媒体节点、推流列表、国标级联、用户与权限。</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="container">
+    <nav class="foot__nav" aria-label="页脚">
+      <a href="../">← 返回无人机巡检平台</a>
+    </nav>
+    <p class="foot__legal">Copyright 2026 视频联网平台</p>
+  </div>
+</footer>
+<script>window.hallmarkSlots = (m) => { for (const [k, v] of Object.entries(m)) { const s = document.querySelector(`[data-slot="${k}"]`); if (!s) continue; const im = new Image(); im.src = typeof v === 'string' ? v : v.src; im.alt = (typeof v === 'object' && v.alt) || s.dataset.alt || ''; s.querySelectorAll(':scope > img').forEach((o) => o.remove()); s.prepend(im); } };
+document.querySelectorAll('[data-slot] img').forEach((i) => { if (i.complete && !i.naturalWidth) i.remove(); else i.addEventListener('error', () => i.remove(), { once: true }); });</script>
+</body>
+</html>

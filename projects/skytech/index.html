@@ -1,0 +1,404 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>无人机巡检平台</title>
+  <meta name="description" content="大疆机场按航线自动起降，一次覆盖输电线路、变电站与光伏场站；缺陷当天进工单，派到负责的人。">
+  <link rel="stylesheet" href="./page.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="container">
+    <div class="nav__bar">
+      <a class="brand" href="#top" aria-label="无人机巡检平台首页">
+        无人机巡检平台
+      </a>
+      <nav class="nav__links" aria-label="主导航">
+        <a href="#run">巡检流程</a>
+        <a href="#detect">识别能力</a>
+        <a href="#deploy">私有化定制</a>
+        <a href="./video/">视频监控平台</a>
+      </nav>
+      <a class="btn nav__cta" href="mailto:neoemacs@163.com?subject=%E6%97%A0%E4%BA%BA%E6%9C%BA%E5%B7%A1%E6%A3%80%E5%B9%B3%E5%8F%B0%20%C2%B7%20%E5%92%A8%E8%AF%A2">联系我们</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="top">
+    <div class="band" aria-hidden="true"><img class="" src="./img/band-hero.jpg" alt="" fetchpriority="high" decoding="async" width="1600" height="1000"></div>
+    <div class="container hero__grid">
+      <div class="hero__text">
+        <h1>一次自主巡检，<br>缺陷当天闭环。</h1>
+        <p class="lead">机场按航线自动起降，线路、<span class="nw">变电站</span>、<span class="nw">光伏场站</span><span class="nw">一次覆盖</span>；<span class="nw">识别结果</span><span class="nw">落进工单</span>，直接派到负责的人。</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="mailto:neoemacs@163.com?subject=%E6%97%A0%E4%BA%BA%E6%9C%BA%E5%B7%A1%E6%A3%80%E5%B9%B3%E5%8F%B0%20%C2%B7%20%E5%92%A8%E8%AF%A2">联系我们</a>
+          <a class="btn" href="#run">看一次完整巡检</a>
+        </div>
+      </div>
+
+      <div class="record" data-slot="record" data-kind="product"
+           data-alt="平台巡检记录截图：一次夜间光伏巡检的缺陷行与判定">
+        <header class="record__head">
+          <p class="record__title">夜间巡检 · 光伏 3 区</p>
+          <p class="record__span">03:12 至 06:42</p>
+        </header>
+        <div class="record__cols" aria-hidden="true">
+          <span>序号</span><span>时间</span><span>对象</span><span>读数</span><span>判定</span>
+        </div>
+        <ol class="record__rows">
+          <li class="record__row record__row--open">
+            <span class="record__idx">01</span>
+            <span class="record__time"><span class="visually-hidden">时间 </span>05:26</span>
+            <span class="record__obj"><span class="visually-hidden">对象 </span>组串 3-17<small>热斑</small></span>
+            <span class="record__val"><span class="visually-hidden">读数 </span>62.4℃</span>
+            <span class="record__state is-open"><span class="visually-hidden">判定 </span>待复核</span>
+          </li>
+          <li class="record__row">
+            <span class="record__idx">02</span>
+            <span class="record__time"><span class="visually-hidden">时间 </span>05:27</span>
+            <span class="record__obj"><span class="visually-hidden">对象 </span>组串 3-18<small>无异常</small></span>
+            <span class="record__val"><span class="visually-hidden">读数 </span>41.2℃</span>
+            <span class="record__state"><span class="visually-hidden">判定 </span>已归档</span>
+          </li>
+          <li class="record__row">
+            <span class="record__idx">03</span>
+            <span class="record__time"><span class="visually-hidden">时间 </span>05:31</span>
+            <span class="record__obj"><span class="visually-hidden">对象 </span>组串 3-19<small>整串缺失</small></span>
+            <span class="record__val is-empty"><span class="visually-hidden">读数 </span>无读数</span>
+            <span class="record__state is-cool"><span class="visually-hidden">判定 </span>工单已开</span>
+          </li>
+          <li class="record__row">
+            <span class="record__idx">04</span>
+            <span class="record__time"><span class="visually-hidden">时间 </span>05:33</span>
+            <span class="record__obj"><span class="visually-hidden">对象 </span>组串 3-20<small>无异常</small></span>
+            <span class="record__val"><span class="visually-hidden">读数 </span>39.8℃</span>
+            <span class="record__state"><span class="visually-hidden">判定 </span>已归档</span>
+          </li>
+          <li class="record__row">
+            <span class="record__idx">05</span>
+            <span class="record__time"><span class="visually-hidden">时间 </span>05:36</span>
+            <span class="record__obj"><span class="visually-hidden">对象 </span>组串 3-21<small>无异常</small></span>
+            <span class="record__val"><span class="visually-hidden">读数 </span>40.5℃</span>
+            <span class="record__state"><span class="visually-hidden">判定 </span>已归档</span>
+          </li>
+        </ol>
+        <dl class="record__foot">
+          <div><dt>复核</dt><dd class="who">运维一班</dd></div>
+          <div><dt>时间</dt><dd class="when">06:38</dd></div>
+          <div><dt>依据</dt><dd>红外与可见光同组归档</dd></div>
+        </dl>
+        <p class="record__more"><span>1 处待复核</span><a href="#defects">打开缺陷库</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="run" id="run">
+    <div class="band" aria-hidden="true"><img class="" src="./img/band-run.jpg" alt="" loading="lazy" decoding="async" width="1600" height="1000"></div>
+    <div class="container">
+      <div class="sec-head">
+        <h2>从起飞到复核</h2>
+        <p class="lead">以一次夜间光伏巡检为例，人只出现在最后一步。</p>
+      </div>
+      <div class="run__grid">
+        <ol class="trail">
+          <li>
+            <p class="trail__time">04:58</p>
+            <h3>开舱起飞</h3>
+            <p>按航线拍完整个方阵，组串编号和坐标随照片写入。</p>
+            <p class="trail__who"><span class="cool">机场</span> · 自动执行</p>
+          </li>
+          <li>
+            <p class="trail__time">05:26</p>
+            <h3>热斑被标出</h3>
+            <p>组串 3-17，红外与可见光各一张，识别结果落在原图上。</p>
+            <p class="trail__who"><span class="cool">识别服务</span> · 自动执行</p>
+          </li>
+          <li class="is-person">
+            <p class="trail__time">05:31</p>
+            <h3>工单开出</h3>
+            <p>派给运维一班，附坐标、原图和处理建议。</p>
+            <p class="trail__who"><span class="person">运维一班</span> · 待处理</p>
+          </li>
+          <li class="is-person">
+            <p class="trail__time">07:10</p>
+            <h3>复核完成</h3>
+            <p>缺陷入库，整改记录留在同一条工单里，报告可导出。</p>
+            <p class="trail__who"><span class="person">复核人</span> · 已归档</p>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="detect" id="detect">
+    <div class="band band--stack" aria-hidden="true"><img class="is-on" data-pane="pane-line" src="./img/band-line.jpg" alt="" loading="lazy" decoding="async" width="1600" height="1000"></div>
+    <div class="band" aria-hidden="true"><img class="" data-pane="pane-station" src="./img/band-station.jpg" alt="" loading="lazy" decoding="async" width="1600" height="1000"></div>
+    <div class="band" aria-hidden="true"><img class="" data-pane="pane-pv" src="./img/band-pv.jpg" alt="" loading="lazy" decoding="async" width="1600" height="1000"></div>
+    <div class="container">
+      <div class="sec-head">
+        <h2>一类场站一套模型，<br>平台只有一套</h2>
+        <p class="lead">线路看金具与通道，变电站看表计与发热，光伏看<span class="nw">组串</span>与遮挡。换一类场站，<span class="nw">只换模型和航线</span>。</p>
+      </div>
+      <div class="chips" role="tablist" aria-label="场站类型">
+        <button type="button" role="tab" id="tab-line" aria-selected="true" aria-controls="pane-line">输电线路</button>
+        <button type="button" role="tab" id="tab-station" aria-selected="false" aria-controls="pane-station" tabindex="-1">变电站</button>
+        <button type="button" role="tab" id="tab-pv" aria-selected="false" aria-controls="pane-pv" tabindex="-1">光伏场站</button>
+      </div>
+
+      <div class="pane" role="tabpanel" id="pane-line" aria-labelledby="tab-line">
+        <div class="pane__grid">
+          <ul class="finds">
+            <li><h3>绝缘子破损</h3><p>自爆、裂纹、污秽，按塔号归档。</p></li>
+            <li><h3>导线断股</h3><p>散股、异物挂载，标在导线的哪一段。</p></li>
+            <li><h3>通道树障</h3><p>超高树木与施工机械，靠近哪一基塔。</p></li>
+          </ul>
+          <div class="specimen" data-slot="specimen-line" data-kind="product"
+               data-alt="输电线路检出示例：塔号 118 中相绝缘子破损的字段">
+            <div class="specimen__head"><span>检出示例</span><span class="specimen__id">塔 118</span></div>
+            <dl>
+              <div><dt>部件</dt><dd>绝缘子</dd></div>
+              <div><dt>相别</dt><dd class="is-num">中相</dd></div>
+              <div><dt>缺陷</dt><dd>破损</dd></div>
+              <div><dt>原图</dt><dd class="is-num">4 张</dd></div>
+            </dl>
+          </div>
+        </div>
+      </div>
+
+      <div class="pane" role="tabpanel" id="pane-station" aria-labelledby="tab-station" hidden>
+        <div class="pane__grid">
+          <ul class="finds">
+            <li><h3>设备发热</h3><p>红外测温，按设备与相别记录。</p></li>
+            <li><h3>表计读数</h3><p>指针表与数字表，读数随照片存下。</p></li>
+            <li><h3>外观异常</h3><p>锈蚀、渗漏、异物，一并进缺陷库。</p></li>
+          </ul>
+          <div class="specimen" data-slot="specimen-station" data-kind="product"
+               data-alt="变电站检出示例：2 号主变 B 相温度 78.4 摄氏度的字段">
+            <div class="specimen__head"><span>检出示例</span><span class="specimen__id">2# 主变</span></div>
+            <dl>
+              <div><dt>设备</dt><dd>2# 主变</dd></div>
+              <div><dt>相别</dt><dd class="is-num">B</dd></div>
+              <div><dt>温度</dt><dd class="is-num">78.4℃</dd></div>
+              <div><dt>原图</dt><dd class="is-num">3 张</dd></div>
+            </dl>
+          </div>
+        </div>
+      </div>
+
+      <div class="pane" role="tabpanel" id="pane-pv" aria-labelledby="tab-pv" hidden>
+        <div class="pane__grid">
+          <ul class="finds">
+            <li><h3>组串缺失</h3><p>正射影像分割，缺一块也数得出来。</p></li>
+            <li><h3>热斑</h3><p>红外异常点，对应到组串编号。</p></li>
+            <li><h3>遮挡与污渍</h3><p>组件上的阴影、积灰，按方阵统计。</p></li>
+          </ul>
+          <div class="specimen" data-slot="specimen-pv" data-kind="product"
+               data-alt="光伏场站检出示例：三区组串 3-17 温度 62.4 摄氏度的字段">
+            <div class="specimen__head"><span>检出示例</span><span class="specimen__id">3 区</span></div>
+            <dl>
+              <div><dt>方阵</dt><dd class="is-num">3 区</dd></div>
+              <div><dt>组串</dt><dd class="is-num">3-17</dd></div>
+              <div><dt>温度</dt><dd class="is-num">62.4℃</dd></div>
+              <div><dt>原图</dt><dd class="is-num">4 张</dd></div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="dock" id="dock">
+    <div class="band" aria-hidden="true"><img class="" src="./img/band-dock.jpg" alt="" loading="lazy" decoding="async" width="1600" height="1000"></div>
+    <div class="container">
+      <div class="sec-head">
+        <h2>机场自动起降</h2>
+        <p class="lead">定时任务、自动回舱、失败重试，都不需要人到现场。</p>
+      </div>
+      <dl class="readout" data-slot="dock" data-kind="product"
+          data-alt="机巢遥测面板截图：舱内温度、风速、RTK、电量与下次任务">
+        <div class="readout__id">
+          <dt>机巢</dt>
+          <dd>03</dd>
+          <span class="readout__state">就绪</span>
+        </div>
+        <div><dt>舱内温度</dt><dd class="is-num">26.4℃</dd></div>
+        <div><dt>风速</dt><dd class="is-num">3.2 m/s</dd></div>
+        <div><dt>RTK</dt><dd>固定解</dd></div>
+        <div><dt>电量</dt><dd class="is-num">86%</dd></div>
+        <div><dt>下次任务</dt><dd class="is-num is-clock">明天 04:58</dd></div>
+      </dl>
+      <p class="dock__note">大疆机场通过 MQTT 接入，状态与告警实时回传；手柄无人机走 WebSocket 与上云 API。</p>
+    </div>
+  </section>
+
+  <section class="defects" id="defects">
+    <div class="band" aria-hidden="true"><img class="" src="./img/band-defects.jpg" alt="" loading="lazy" decoding="async" width="1600" height="1000"></div>
+    <div class="container">
+      <div class="defects__grid">
+        <div class="defects__text">
+          <h2>缺陷治理</h2>
+          <p class="lead">一条缺陷从检出到归档，时间、动作、<span class="nw">经手人</span>都留在同一张工单上。</p>
+          <p class="defects__note">节点不会被改写，也删不掉；报告导出时连原图和复查照片一起带走。</p>
+        </div>
+        <div class="remedy" data-slot="remedy" data-kind="product"
+             data-alt="缺陷工单的推进记录：组串 3-19 从巡检工单到归档复核的六个时间节点">
+          <header class="remedy__head">
+            <p class="remedy__title">工单 GF-0319 · 光伏 3 区 组串 3-19</p>
+            <p class="remedy__span">已归档</p>
+          </header>
+          <div class="remedy__cols" aria-hidden="true">
+            <span>时间</span><span>做了什么</span><span>经手</span><span>结果</span>
+          </div>
+          <ol class="remedy__rows">
+            <li class="remedy__row">
+              <span class="remedy__time"><span class="visually-hidden">时间 </span>04:58</span>
+              <span class="remedy__act"><span class="visually-hidden">做了什么 </span>巡检工单<small>夜巡 3 号方阵，机场自动执行</small></span>
+              <span class="remedy__who is-cool"><span class="visually-hidden">经手 </span>排程</span>
+              <span class="remedy__res"><span class="visually-hidden">结果 </span>已下发</span>
+            </li>
+            <li class="remedy__row">
+              <span class="remedy__time"><span class="visually-hidden">时间 </span>05:31</span>
+              <span class="remedy__act"><span class="visually-hidden">做了什么 </span>检出缺陷<small>组串 3-19 整串缺失，16 块无读数</small></span>
+              <span class="remedy__who is-cool"><span class="visually-hidden">经手 </span>识别服务</span>
+              <span class="remedy__res"><span class="visually-hidden">结果 </span>原图 2 张</span>
+            </li>
+            <li class="remedy__row">
+              <span class="remedy__time"><span class="visually-hidden">时间 </span>05:33</span>
+              <span class="remedy__act"><span class="visually-hidden">做了什么 </span>开出消缺工单<small>派给运维一班，限 12 小时</small></span>
+              <span class="remedy__who is-cool"><span class="visually-hidden">经手 </span>系统</span>
+              <span class="remedy__res"><span class="visually-hidden">结果 </span>GF-0319</span>
+            </li>
+            <li class="remedy__row">
+              <span class="remedy__time"><span class="visually-hidden">时间 </span>06:10</span>
+              <span class="remedy__act"><span class="visually-hidden">做了什么 </span>人工接单<small>八分钟后到站</small></span>
+              <span class="remedy__who is-person"><span class="visually-hidden">经手 </span>运维一班</span>
+              <span class="remedy__res"><span class="visually-hidden">结果 </span>已确认</span>
+            </li>
+            <li class="remedy__row">
+              <span class="remedy__time"><span class="visually-hidden">时间 </span>06:52</span>
+              <span class="remedy__act"><span class="visually-hidden">做了什么 </span>现场处理<small>支路开关跳闸，已复位</small></span>
+              <span class="remedy__who is-person"><span class="visually-hidden">经手 </span>运维一班</span>
+              <span class="remedy__res"><span class="visually-hidden">结果 </span>补拍 3 张</span>
+            </li>
+            <li class="remedy__row remedy__row--done">
+              <span class="remedy__time"><span class="visually-hidden">时间 </span>07:08</span>
+              <span class="remedy__act"><span class="visually-hidden">做了什么 </span>归档复核<small>电流恢复正常</small></span>
+              <span class="remedy__who is-person"><span class="visually-hidden">经手 </span>复核人</span>
+              <span class="remedy__res"><span class="visually-hidden">结果 </span>报告已导出</span>
+            </li>
+          </ol>
+          <footer class="remedy__foot">
+            <span>6 个节点</span>
+            <span>原图 5 张</span>
+            <span>留痕可导出</span>
+          </footer>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="deploy" id="deploy">
+    <div class="band" aria-hidden="true"><img class="" src="./img/band-deploy.jpg" alt="" loading="lazy" decoding="async" width="1600" height="1000"></div>
+    <div class="container">
+      <h2 class="statement">私有化定制</h2>
+      <p class="deploy__lead">平台部署在你的机房，算法接你的清单，数据不出你的边界。按你的场地和制度配，不把<span class="nw">你们</span>塞进一套标准产品。</p>
+      <ul class="deploy__list">
+        <li><h3>私有化部署平台</h3><p>平台、数据库、对象存储都装进内网机房，网络边界不用为它开洞。</p></li>
+        <li><h3>主流算法接入</h3><p>识别服务按标准接口接入，主流模型都能换，平台不绑在一家算法上。</p></li>
+        <li><h3>按你的组织定制</h3><p>单位、角色、工单流程按现行制度配，数据与视图互相隔离。</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="faq">
+    <div class="band" aria-hidden="true"><img class="" src="./img/band-faq.jpg" alt="" loading="lazy" decoding="async" width="1600" height="1000"></div>
+    <div class="container faq__grid">
+      <h2>常见问题</h2>
+      <dl class="qa">
+        <div>
+          <dt>数据放在哪里？</dt>
+          <dd>私有化部署时，平台、数据库和对象存储都在你的内网。</dd>
+        </div>
+        <div>
+          <dt>一张巡检报告包含什么？</dt>
+          <dd>场站与日期、告警总数、缺陷明细，以及标注好的正射影像。</dd>
+        </div>
+        <div>
+          <dt>多久跑一次？</dt>
+          <dd>按你的排班定。机场按计划自动起飞，不需要现场值守。</dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="close" id="contact">
+    <div class="band" aria-hidden="true"><img class="" src="./img/band-close.jpg" alt="" loading="lazy" decoding="async" width="1600" height="1000"></div>
+    <div class="container close__grid">
+      <div>
+        <h2>先看一次真机巡检</h2>
+        <p class="lead">把你要看的场站和时段写进邮件，我们带你走一遍从起飞到复核。</p>
+      </div>
+      <div class="mail">
+        <p class="mail__kicker">邮件联系</p>
+        <a class="mail__addr" href="mailto:neoemacs@163.com?subject=%E6%97%A0%E4%BA%BA%E6%9C%BA%E5%B7%A1%E6%A3%80%E5%B9%B3%E5%8F%B0%20%C2%B7%20%E5%92%A8%E8%AF%A2">neoemacs@163.com</a>
+        <p class="mail__note">点一下打开邮件客户端，收件人与标题已填好。用网页邮箱的话，直接复制上面的地址。</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="container foot__inner">
+    <p class="foot__brand">无人机巡检平台</p>
+    <nav class="foot__links" aria-label="页脚">
+      <a href="#run">巡检流程</a>
+      <a href="#detect">识别能力</a>
+      <a href="#deploy">私有化定制</a>
+      <a href="./video/">视频监控平台</a>
+      <a href="mailto:neoemacs@163.com?subject=%E6%97%A0%E4%BA%BA%E6%9C%BA%E5%B7%A1%E6%A3%80%E5%B9%B3%E5%8F%B0%20%C2%B7%20%E5%92%A8%E8%AF%A2">联系我们</a>
+    </nav>
+    <!-- Hallmark · 照片署名按用户要求移出页面；完整许可清单见 .hallmark/log.json 的 credits -->
+    <p class="foot__legal">© 2026 无人机巡检平台</p>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    var tabs = Array.prototype.slice.call(document.querySelectorAll('[role="tab"]'));
+    function bandFor(id) {
+      var list = document.querySelectorAll('.band img[data-pane]');
+      for (var i = 0; i < list.length; i++) if (list[i].dataset.pane === id) return list[i];
+      return null;
+    }
+    function select(tab) {
+      tabs.forEach(function (t) {
+        var on = t === tab;
+        t.setAttribute('aria-selected', on ? 'true' : 'false');
+        t.tabIndex = on ? 0 : -1;
+        var pane = document.getElementById(t.getAttribute('aria-controls'));
+        if (pane) pane.hidden = !on;
+        var band = bandFor(t.getAttribute('aria-controls'));
+        if (band) band.classList.toggle('is-on', on);
+      });
+      tab.focus();
+    }
+    tabs.forEach(function (tab) {
+      tab.addEventListener('click', function () { select(tab); });
+      tab.addEventListener('keydown', function (e) {
+        var i = tabs.indexOf(tab);
+        if (e.key === 'ArrowRight' || e.key === 'ArrowDown') { e.preventDefault(); select(tabs[(i + 1) % tabs.length]); }
+        if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') { e.preventDefault(); select(tabs[(i - 1 + tabs.length) % tabs.length]); }
+      });
+    });
+  })();
+</script>
+
+<script>window.hallmarkSlots = (m) => { for (const [k, v] of Object.entries(m)) { const s = document.querySelector(`[data-slot="${k}"]`); if (!s) continue; const im = new Image(); im.src = typeof v === 'string' ? v : v.src; im.alt = (typeof v === 'object' && v.alt) || s.dataset.alt || ''; s.querySelectorAll(':scope > img').forEach((o) => o.remove()); s.prepend(im); } };
+document.querySelectorAll('[data-slot] img').forEach((i) => { if (i.complete && !i.naturalWidth) i.remove(); else i.addEventListener('error', () => i.remove(), { once: true }); });</script>
+</body>
+</html>

@@ -1,19 +1,16 @@
 <!DOCTYPE html>
 <html
-  lang="en"
+  lang="zh-CN"
   dir="ltr"
-  
-><meta charset="utf-8">
+  data-color-scheme="dark"
+  class="dark"
+><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1319&amp;path=livereload" data-no-instant defer></script><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
 
-<title>Posts | sincebyte</title>
+<title>文章 | sincebyte</title>
 
-<meta name="generator" content="Hugo Eureka 0.9.3" />
-<link rel="stylesheet" href="../../../css/eureka.min.2249030e0c71acb25e1ca33676512ae2ca5acd79884a413e95371b5b21585fa28e91ee4923f1f7082ed447f05decc5f7.css">
-<script defer src="../../../js/eureka.min.e8043b71b627e3cfd9b2a5de56adf007f5af83dee672ca0c186aa2e29a10d6f648632064d0c00b2fa4d1b11e0f196af3.js"></script>
-
-
+<meta name="generator" content="Hugo 0.152.0" />
 
 
 
@@ -28,7 +25,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload"
-  href="https://fonts.googleapis.com/css2?family=Lora:wght@400;600;700&amp;family=Noto&#43;Serif&#43;SC:wght@400;600;700&amp;display=swap"
+  href="https://fonts.googleapis.com/css2?family=IBM&#43;Plex&#43;Sans:wght@400;500;600&amp;family=Familjen&#43;Grotesk:wght@500;600;700&amp;display=swap"
   as="style" onload="this.onload=null;this.rel='stylesheet'">
 
 
@@ -40,10 +37,10 @@
    crossorigin></script>
   <script defer src="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.4.0/build/languages/dart.min.js"
      crossorigin></script>
-<link rel="stylesheet" href="../../../css/highlightjs.min.a02d1b7bfa7653e4d7684d8787a2acd5fe733bb02bc51100ed283b052fb81ac1bd98abbcd0af6ad005b66b8f284a3ab2.css" media="print" onload="this.media='all';this.onload=null">
+<link rel="stylesheet" href="http://localhost:1319/css/highlightjs.min.a02d1b7bfa7653e4d7684d8787a2acd5fe733bb02bc51100ed283b052fb81ac1bd98abbcd0af6ad005b66b8f284a3ab2.css" media="print" onload="this.media='all';this.onload=null">
 
 
-<script defer type="text/javascript" src="../../../js/fontawesome.min.e8b78e74360719970ff567fa3f7689b0944ee936e5c227067577b0720e367c90aa1fb858e486a4f411be5463f342ee6d.js"></script>
+<script defer type="text/javascript" src="http://localhost:1319/js/fontawesome.min.e8b78e74360719970ff567fa3f7689b0944ee936e5c227067577b0720e367c90aa1fb858e486a4f411be5463f342ee6d.js"></script>
 
 
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.15.2/dist/katex.min.css"
@@ -73,342 +70,45 @@
 
 
 
-<link rel="stylesheet" href="../../../css/default.css">
-<link rel="preload" href="../../../css/jinkai.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="preload" href="../../../css/KodeMono-Regular.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="preload" href="../../../css/angelina.ttf" as="font" type="font/ttf" crossorigin>
+<meta name="description" content="sincebyte 的全部文章：Java、Spring、Kafka、Emacs 与本地 AI 工具的使用记录。">
 
-<style>
-  html:not(.fonts-loaded) body {
-    visibility: hidden;
-  }
-</style>
+<link rel="stylesheet" href="/css/tokens.css">
+<link rel="stylesheet" href="/css/base.css">
+<link rel="stylesheet" href="/css/default.css">
+<script src="/posts/pagefind/pagefind-ui.js" type="module"></script>
+<script defer src="/js/site.js"></script>
+
 <script>
+  
   (function () {
-    var revealed = false;
-    function reveal() {
-      if (revealed) return;
-      revealed = true;
-      document.documentElement.classList.add("fonts-loaded");
-    }
-
-    setTimeout(reveal, 4000);
-
-    if (document.fonts && document.fonts.ready) {
-      document.fonts.ready.then(reveal).catch(reveal);
-    } else {
-      reveal();
-    }
+    var scheme = document.documentElement.dataset.colorScheme || "";
+    var stored = null;
+    try { stored = localStorage.getItem("lightDarkMode"); } catch (e) {}
+    var prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+    var wantDark = stored === "Dark" || ((stored === "Auto" || stored === null) && prefersDark);
+    if (scheme === "light") wantDark = stored === "Dark";
+    else if (scheme === "dark") wantDark = stored !== "Light";
+    if (wantDark) document.documentElement.classList.add("dark");
+    else document.documentElement.classList.remove("dark");
   })();
-</script>
-<noscript><style>html body { visibility: visible !important; }</style></noscript>
-
-<script>
-  
-  document.addEventListener("DOMContentLoaded", function () {
-    var search = document.getElementById("search");
-    if (!search) return;
-
-    var LOCK = "data-pf-autoloading";
-    var THRESHOLD = 120; 
-    var scheduled = false;
-
-    function getDrawer() {
-      return search.querySelector(".pagefind-ui__drawer");
-    }
-
-    function loadMoreIfNeeded() {
-      var drawer = getDrawer();
-      if (!drawer || drawer.getAttribute(LOCK) === "1") return;
-
-      var remain =
-        drawer.scrollHeight - drawer.scrollTop - drawer.clientHeight;
-      if (remain > THRESHOLD) return;
-
-      var btn = drawer.querySelector(".pagefind-ui__button");
-      if (!btn || btn.disabled) return;
-
-      var before = drawer.querySelectorAll(".pagefind-ui__result").length;
-      drawer.setAttribute(LOCK, "1");
-      btn.click();
-
-      
-      
-      var started = Date.now();
-      (function waitForResults() {
-        if (!document.body.contains(drawer)) return;
-        var now = drawer.querySelectorAll(".pagefind-ui__result").length;
-        var changed = now !== before;
-        if (!changed && Date.now() - started < 2000) {
-          window.requestAnimationFrame(waitForResults);
-          return;
-        }
-        drawer.removeAttribute(LOCK);
-        if (changed) loadMoreIfNeeded();
-      })();
-    }
-
-    function scheduleCheck() {
-      if (scheduled) return;
-      scheduled = true;
-      window.requestAnimationFrame(function () {
-        scheduled = false;
-        loadMoreIfNeeded();
-      });
-    }
-
-    
-    new MutationObserver(scheduleCheck).observe(search, {
-      childList: true,
-      subtree: true,
-    });
-
-    
-    document.addEventListener(
-      "scroll",
-      function (e) {
-        var t = e.target;
-        if (t && t.classList && t.classList.contains("pagefind-ui__drawer")) {
-          scheduleCheck();
-        }
-      },
-      true
-    );
-
-    
-    document.addEventListener(
-      "wheel",
-      function (e) {
-        var drawer = getDrawer();
-        if (!drawer) return;
-        if (drawer.classList.contains("pf-collapsed")) return;
-        if (window.getComputedStyle(drawer).display === "none") return;
-        if (!search.contains(e.target)) return;
-
-        var maxScroll = drawer.scrollHeight - drawer.clientHeight;
-        var canScroll = maxScroll > 1;
-        var atBottom = drawer.scrollTop >= maxScroll - 2;
-        var atTop = drawer.scrollTop <= 2;
-        var goingDown = e.deltaY > 0;
-        var btn = drawer.querySelector(".pagefind-ui__button");
-
-        
-        
-        if (drawer.contains(e.target)) {
-          if (canScroll) {
-            if ((goingDown && atBottom) || (!goingDown && atTop)) {
-              e.preventDefault();
-              scheduleCheck();
-            }
-          } else if (btn) {
-            e.preventDefault();
-            scheduleCheck();
-          }
-          return;
-        }
-
-        
-        if (canScroll) {
-          e.preventDefault();
-          var delta = e.deltaY;
-          if (e.deltaMode === 1) delta *= 16;
-          else if (e.deltaMode === 2) delta *= drawer.clientHeight;
-          drawer.scrollTop += delta;
-          scheduleCheck();
-        } else if (btn) {
-          e.preventDefault();
-          scheduleCheck();
-        }
-      },
-      { passive: false, capture: true }
-    );
-
-    
-    document.addEventListener(
-      "click",
-      function (e) {
-        if (search.contains(e.target)) return;
-        var drawer = getDrawer();
-        if (drawer) drawer.classList.add("pf-collapsed");
-      },
-      true
-    );
-
-    
-    search.addEventListener("focusin", function (e) {
-      if (e.target && e.target.tagName === "INPUT" && e.target.value) {
-        var drawer = getDrawer();
-        if (drawer) drawer.classList.remove("pf-collapsed");
-      }
-    });
-    search.addEventListener("input", function () {
-      var drawer = getDrawer();
-      if (drawer) drawer.classList.remove("pf-collapsed");
-    });
-  });
-</script>
-
-<script>
-  
-  document.addEventListener("DOMContentLoaded", function () {
-    var btn = document.getElementById("lightDarkMode");
-    if (!btn) return;
-
-    function isDark() {
-      return document.documentElement.classList.contains("dark");
-    }
-
-    function setIcon(name) {
-      var icon = btn.firstElementChild;
-      if (!icon) return;
-      var old = icon.getAttribute("data-icon");
-      if (old) icon.classList.remove("fa-" + old);
-      icon.setAttribute("data-icon", name);
-      icon.classList.add("fa-" + name);
-    }
-
-    function applyMode(mode) {
-      var iconName = mode === "Dark" ? "moon" : "sun";
-      if (typeof window.switchMode === "function") {
-        var returned = window.switchMode(mode);
-        if (returned) iconName = returned;
-      } else if (mode === "Dark") {
-        document.documentElement.classList.add("dark");
-      } else {
-        document.documentElement.classList.remove("dark");
-      }
-      setIcon(iconName);
-      try {
-        localStorage.setItem("lightDarkMode", mode);
-      } catch (e) {}
-    }
-
-    
-    setIcon(isDark() ? "moon" : "sun");
-
-    btn.addEventListener("click", function (e) {
-      e.preventDefault();
-      e.stopPropagation();
-      applyMode(isDark() ? "Light" : "Dark");
-    });
-  });
-</script>
-
-<script>
-  document.addEventListener("DOMContentLoaded", function () {
-    var reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
-    function buildSplash(inner) {
-      var ns = "http://www.w3.org/2000/svg";
-      var colors = ["#59b8be", "#9ccfe5", "#edc685"];
-      for (var layer = 0; layer < 6; layer++) {
-        var svg = document.createElementNS(ns, "svg");
-        svg.classList.add("tilt-3d__splash");
-        svg.setAttribute("viewBox", "0 0 1000 713");
-        svg.setAttribute("aria-hidden", "true");
-        svg.style.transform = "translateZ(" + (8 + layer * 7) + "px)";
-        svg.style.opacity = 0.92 - layer * 0.11;
-
-        [-1, 1].forEach(function (side) {
-          var group = document.createElementNS(ns, "g");
-          group.style.setProperty("--period", (2 + Math.random() * 1.7) + "s");
-          group.style.setProperty("--phase", (-Math.random() * 4) + "s");
-          var paths = ["", "", ""];
-          for (var i = 0; i < 4; i++) {
-            
-            var x, y;
-            if (i < 2) {
-              var bottomSlot = i * 6 + layer;
-              var alongBottom = Math.sqrt((bottomSlot + Math.random()) / 12);
-              x = 500 + side * alongBottom * 525;
-              y = 656 + layer * 4 + Math.random() * 42;
-            } else {
-              var sideSlot = (i - 2) * 6 + (5 - layer);
-              var alongSide = (sideSlot + Math.random()) / 12;
-              x = 500 + side * (470 + Math.random() * 96);
-              y = 655 - Math.pow(alongSide, 1.35) * 575;
-            }
-            var radius = 9 + layer * 1.8 + Math.random() * 3;
-            var angle = Math.random() * Math.PI * 2;
-            var color = Math.random() < 0.12 ? 2 : i % 2;
-            for (var vertex = 0; vertex < 3; vertex++) {
-              var theta = angle + vertex * Math.PI * 2 / 3;
-              paths[color] += (vertex === 0 ? "M" : "L") + (x + radius * Math.cos(theta)).toFixed(2) + " " +
-                (y + radius * Math.sin(theta)).toFixed(2);
-            }
-            paths[color] += "Z";
-          }
-          paths.forEach(function (shape, index) {
-            var path = document.createElementNS(ns, "path");
-            path.setAttribute("d", shape);
-            path.setAttribute("fill", colors[index]);
-            group.appendChild(path);
-          });
-          svg.appendChild(group);
-        });
-        inner.appendChild(svg);
-      }
-    }
-    document.querySelectorAll(".tilt-3d").forEach(function (frame) {
-      var inner = frame.querySelector(".tilt-3d__inner");
-      buildSplash(inner);
-      var pending = null;
-      var visible = true;
-      var x, y;
-
-      function render() {
-        pending = null;
-        var box = frame.getBoundingClientRect();
-        if (!box.width || !box.height) return;
-        var horizontal = Math.max(-1, Math.min(1, 2 * (x - box.left) / box.width - 1));
-        var vertical = Math.max(-1, Math.min(1, 2 * (y - box.top) / box.height - 1));
-        var shift = reducedMotion.matches ? 0 : horizontal * 9;
-        var pitch = -vertical * (reducedMotion.matches ? 8 : 24);
-        var yaw = horizontal * (reducedMotion.matches ? 12 : 28);
-        inner.style.transform = "translateX(" + shift.toFixed(1) + "px) rotateX(" +
-          pitch.toFixed(2) + "deg) rotateY(" + yaw.toFixed(2) + "deg)";
-      }
-
-      function reset() {
-        cancelAnimationFrame(pending);
-        pending = null;
-        inner.style.removeProperty("transform");
-      }
-
-      new IntersectionObserver(function (entries) {
-        visible = entries[entries.length - 1].isIntersecting;
-        frame.classList.toggle("is-visible", visible);
-        if (!visible) reset();
-      }).observe(frame);
-
-      document.addEventListener("pointermove", function (event) {
-        if (!visible || event.pointerType === "touch") return;
-        x = event.clientX;
-        y = event.clientY;
-        if (pending === null) pending = requestAnimationFrame(render);
-      }, { passive: true });
-      document.documentElement.addEventListener("pointerleave", reset);
-      document.addEventListener("pointercancel", reset);
-      window.addEventListener("blur", reset);
-      reducedMotion.addEventListener("change", reset);
-    });
-  });
 </script>
 
 
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-JG65ZRWWHN"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-JG65ZRWWHN');
+  function gtag() {
+    dataLayer.push(arguments);
+  }
+  gtag("js", new Date());
+  gtag("config", "G-JG65ZRWWHN");
 </script>
 
-<link rel="icon" type="image/png" sizes="32x32" href="../../../images/icon_hu_4f4e55a10d73f6ba.png">
-<link rel="apple-touch-icon" sizes="180x180" href="../../../images/icon_hu_8190559dabbef89f.png">
+<link rel="icon" type="image/png" sizes="32x32" href="http://localhost:1319/images/icon_hu_4f4e55a10d73f6ba.png">
+<link rel="apple-touch-icon" sizes="180x180" href="http://localhost:1319/images/icon_hu_8190559dabbef89f.png">
 
 <meta name="description"
-  content="Eureka is a elegant and powerful theme for Hugo.">
+  content="sincebyte 的全部文章：Java、Spring、Kafka、Emacs 与本地 AI 工具的使用记录。">
 
 
 
@@ -420,86 +120,64 @@
     "itemListElement":[{
             "@type":"ListItem",
             "position":  1 ,
-            "name": "Org Clock",
-            "description": "\u003cp\u003eorg mode 可以记录您在特定任务中花费了多长时间，最终通过统计结果来进行分析回顾，对于时间管理有需求的专业人士这是很棒的功能。\u003c/p\u003e",
-            "url": "/posts/org-clock/"
+            "name": "emacs 同步微信消息数量",
+            "description": "\u003cp\u003e使用 emacs 由于太专注了，往往容易漏掉微信的消息。 如果能在 emacs 中显示微信的消息数量那就太棒了。\u003c/p\u003e",
+            "url": "http://localhost:1319/posts/emacs-wechat-msg-count/"
         },{
             "@type":"ListItem",
             "position":  2 ,
-            "name": "DeferredResult 使用指南",
-            "description": "\u003cp\u003e\u003ccode\u003eDeferredResult\u003c/code\u003e 是 Spring MVC 提供的异步 HTTP 响应机制。Controller 方法可以先返回一个「占位结果」，在稍后的任意线程中再调用 \u003ccode\u003esetResult()\u003c/code\u003e 完成真正的 HTTP 响应。\u003c/p\u003e\n\u003cp\u003e适用于「请求发起快、结果产出慢」的场景：等待第三方回调、消息队列响应、长轮询、跨服务异步通知等。HTTP 请求线程只负责「注册等待 + 触发业务」，真正的响应在异步事件到达后再写出。\u003c/p\u003e",
-            "url": "/posts/deferredresult-%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97/"
+            "name": "Emacs Patches",
+            "description": "\u003cp\u003eSome emacs features need to be implement with patches. let\u0026rsquo;s make a patch and apply it.\u003c/p\u003e",
+            "url": "http://localhost:1319/posts/emacs-patches/"
         },{
             "@type":"ListItem",
             "position":  3 ,
-            "name": "Python Version Management \u0026 Virtual Environments",
-            "description": "\u003cp\u003eInstalling multiple Python versions on the same machine, isolating project dependencies, and understanding how import works.\u003c/p\u003e",
-            "url": "/posts/python-env/"
+            "name": "Yolo V8",
+            "description": "\u003cp\u003eUltralytics YOLOv8 和 Darknet 是与 YOLO（You Only Look Once）目标检测模型相关的两个不同实现。它的主要特点是将目标检测问题视为回归问题，直接在图像上预测边界框和类别。\u003c/p\u003e",
+            "url": "http://localhost:1319/posts/yolo-v8/"
         },{
             "@type":"ListItem",
             "position":  4 ,
-            "name": "Python Basic Useage Inneoemacs",
-            "description": "\u003cp\u003eI don’t use python much, but I still record the useful information.\u003c/p\u003e",
-            "url": "/posts/python-basic-useage-inneoemacs/"
+            "name": "H2 Usage",
+            "description": "\u003cp\u003eh2 features are Very fast, open source, JDBC API, Embedded and server modes; in-memory databases, Browser based Console application, Small footprint: around 2.5 MB jar file size.\u003c/p\u003e",
+            "url": "http://localhost:1319/posts/h2-usage/"
         },{
             "@type":"ListItem",
             "position":  5 ,
-            "name": "Windows Autohotkey Setting",
-            "description": "\u003cp\u003eautohotkey 在 windows 上改键的神器. 借此可以实现在 macos 下与 karabiner-Elements 同样的效果.\u003c/p\u003e",
-            "url": "/posts/windows-autohotkey-setting/"
+            "name": "Sentinel Usage",
+            "description": "\u003cp\u003eSentinel 是阿里巴巴开源的面向分布式服务架构的 \u003cstrong\u003e流量防护\u003c/strong\u003e 组件。它以流量为切入点，从 \u003ca href=\"https://github.com/alibaba/Sentinel\"\u003e流量控制\u003c/a\u003e、\u003ca href=\"https://github.com/alibaba/Sentinel\"\u003e熔断降级\u003c/a\u003e、\u003ca href=\"https://github.com/alibaba/Sentinel\"\u003e系统负载保护\u003c/a\u003e 等多个维度保障服务稳定性。\u003c/p\u003e",
+            "url": "http://localhost:1319/posts/sentinel-usage/"
         },{
             "@type":"ListItem",
             "position":  6 ,
-            "name": "Maven 项目骨架",
-            "description": "\u003cp\u003e项目初期如何快速搭建符合规范、便于定制的项目结构, 相信这是大家一直在追求的. 所幸 Maven 提供了 archetypes 插件可满足这一诉求.\u003c/p\u003e",
-            "url": "/posts/maven-%E9%A1%B9%E7%9B%AE%E9%AA%A8%E6%9E%B6/"
+            "name": "Ftp Resume Transfer",
+            "description": "\u003cp\u003eResumable transfer significantly improves the efficiency of file transfers,It is very efficient and convenient.Let\u0026rsquo;s try it in java\u003c/p\u003e",
+            "url": "http://localhost:1319/posts/ftp-resume-transfer/"
         },{
             "@type":"ListItem",
             "position":  7 ,
-            "name": "在neo Emacs中制作表格和绘图",
-            "description": "\u003cp\u003e在Neo Emacs中制作表格和绘图可极大激发我们的生产力, 除了使用PlantUML、D2、dot graphviz等绘图工具外, 可以将 org table 与 gnuplot 结合形成强大的绘制统计报表的需求, 进行各类汇总报告分析.\u003c/p\u003e",
-            "url": "/posts/%E5%9C%A8neo-emacs%E4%B8%AD%E5%88%B6%E4%BD%9C%E8%A1%A8%E6%A0%BC%E5%92%8C%E7%BB%98%E5%9B%BE/"
-        },{
-            "@type":"ListItem",
-            "position":  8 ,
-            "name": "Clickhouse Tutorial",
-            "description": "\u003cp\u003eclickhouse 可用于联机分析OLAP的列式数据库管理系统. 定位与OLAP离线数据处理,相比于OLTP在线事务处理,clickhouse更关注于海量数据的计算分析, 关注的是数据的吞吐、查询速度、计算性能等指标.\u003c/p\u003e",
-            "url": "/posts/clickhouse-tutorial/"
-        },{
-            "@type":"ListItem",
-            "position":  9 ,
-            "name": "ElasticSearch Part1",
-            "description": "\u003cp\u003e最近几年elastic推出了elastic lisence, elastic 认证以对 elastic 的实操性考察难度而闻名.\nBut, 我认为这证明了他们对人才市场挖掘的雄心.\u003c/p\u003e",
-            "url": "/posts/elasticsearch-part1/"
-        },{
-            "@type":"ListItem",
-            "position":  10 ,
-            "name": "VimiumC",
-            "description": "\u003cp\u003eVimium C 解决了在 Chrome 中使用 Vimium 部分页面不生效的问题, 让全键盘流变得更加丝滑.\u003c/p\u003e",
-            "url": "/posts/vimiumc/"
+            "name": "Emacs Tramp",
+            "description": "\u003cp\u003e这是使用 emacs 替代 shell 客户端的绝佳方案。在Emacs中，“tramp” 是一个系统级的文件访问工具，用于通过网络或各种连接方式导入和导出 Emacs 项目。\u003c/p\u003e",
+            "url": "http://localhost:1319/posts/emacs-tramp/"
         }
     ]
 }
-</script><meta property="og:title" content="Posts | sincebyte" />
+</script><meta property="og:title" content="文章 | sincebyte" />
 <meta property="og:type" content="website" />
 
 
-<meta property="og:image" content="/images/icon.png">
+<meta property="og:image" content="http://localhost:1319/images/icon.png">
 
 
-<meta property="og:url" content="/posts/" />
-
-
-
-
-
-<meta property="og:description" content="Eureka is a elegant and powerful theme for Hugo." />
+<meta property="og:url" content="http://localhost:1319/posts/" />
 
 
 
+<meta property="og:description" content="sincebyte 的全部文章：Java、Spring、Kafka、Emacs 与本地 AI 工具的使用记录。" />
 
 
-<meta property="og:locale" content="en" />
+
+<meta property="og:locale" content="zh-CN" />
 
 
 
@@ -518,572 +196,141 @@
 <meta property="article:section" content="posts" />
 
 
-<link rel="alternate" type="application/rss+xml" href="../../../posts/index.xml" title="sincebyte" />
+<link rel="alternate" type="application/rss+xml" href="http://localhost:1319/posts/index.xml" title="sincebyte" />
 
 
+  <body>
+    <a class="skip" href="#main" data-pagefind-ignore>跳到正文</a>
+    <header class="site-head" data-pagefind-ignore>
+      <div class="container site-head__inner"><nav class="site-nav" aria-label="主导航">
+  <a class="site-nav__brand" href="/" aria-label="sincebyte 首页">sincebyte</a>
 
-  <body class="flex min-h-screen flex-col">
-    <header
-      class="min-h-16 pl-scrollbar bg-secondary-bg fixed z-50 flex w-full items-center shadow-sm"
-    >
-      <div class="mx-auto w-full max-w-screen-xl"><link rel="stylesheet" href="../../../posts/pagefind/pagefind-ui.css">
-<script src="../../../posts/pagefind/pagefind-ui.js" type="module"></script>
-<script>
-    let storageColorScheme = localStorage.getItem("lightDarkMode")
-    if (((storageColorScheme == 'Auto' || storageColorScheme == null) && window.matchMedia("(prefers-color-scheme: dark)").matches) || storageColorScheme == "Dark") {
-        document.getElementsByTagName('html')[0].classList.add('dark')
-    }
-</script>
-<nav class="flex items-center justify-between flex-wrap px-4 py-4 md:py-0">
-    <a href="../../../" class="me-6 text-primary-text text-xl font-bold">sincebyte</a>
-    <button id="navbar-btn" class="md:hidden flex items-center px-3 py-2" aria-label="Open Navbar">
-        <i class="fas fa-bars"></i>
+  <button id="navbar-btn" class="site-nav__burger" type="button" aria-label="打开菜单" aria-expanded="false" aria-controls="target">
+    <i class="fas fa-bars" aria-hidden="true"></i>
+  </button>
+
+  <div id="target" class="site-nav__links">
+    <a href="/posts/" class="site-nav__link is-current" aria-current="page">Posts</a>
+    <a href="/tags/" class="site-nav__link">Tags</a>
+    <a href="/about/" class="site-nav__link">About</a>
+    <a href="/index.xml" class="site-nav__link">RSS</a>
+  </div>
+
+  <div class="site-nav__tools">
+    <button type="button" class="site-nav__mode" id="lightDarkMode" aria-label="切换深浅色">
+      <svg class="mode-icon mode-icon--sun" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+        <circle cx="12" cy="12" r="4"></circle>
+        <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path>
+      </svg>
+      <svg class="mode-icon mode-icon--moon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path>
+      </svg>
     </button>
-
-    <div id="target"
-        class="hidden block md:flex md:grow md:justify-between md:items-center w-full md:w-auto text-primary-text z-20">
-        <div class="md:flex md:h-16 text-sm md:grow pb-4 md:pb-0 border-b md:border-b-0">
-            <a href="../../../posts/" class="block mt-4 md:inline-block md:mt-0 md:h-(16-4px) md:leading-(16-4px) box-border md:border-t-2 md:border-b-2  selected-menu-item  me-4">Posts</a>
-            <a href="../../../tags/" class="block mt-4 md:inline-block md:mt-0 md:h-(16-4px) md:leading-(16-4px) box-border md:border-t-2 md:border-b-2  border-transparent  me-4">Tags</a>
-        </div>
-
-        <div class="flex">
-            <div class="relative pt-4 md:pt-0">
-                <div class="cursor-pointer hover:text-eureka" id="lightDarkMode">
-                    <i class="fas fa-adjust"></i>
-                </div>
-                <div class="fixed hidden inset-0 opacity-0 h-full w-full cursor-default z-30" id="is-open">
-                </div>
-                <div class="absolute flex flex-col start-0 md:start-auto end-auto md:end-0 hidden bg-secondary-bg w-48 rounded py-2 border border-tertiary-bg cursor-pointer z-40"
-                    id='lightDarkOptions'>
-                    <span class="px-4 py-1 hover:text-eureka" name="Light">Light</span>
-                    <span class="px-4 py-1 hover:text-eureka" name="Dark">Dark</span>
-                    <span class="px-4 py-1 hover:text-eureka" name="Auto">Auto</span>
-                </div>
-            </div>
-        </div>
-    </div>
-    <div class="fixed hidden inset-0 opacity-0 h-full w-full cursor-default z-0" id="is-open-mobile">
-    </div>
-
-    <div id="search" style="margin-left:20px"> </div>
-
+    <div id="search" class="site-nav__search"></div>
+    <span class="site-nav__hint" aria-hidden="true">⌘K</span>
+  </div>
 </nav>
-<script>
-    
-    let element = document.getElementById('lightDarkMode')
-    if (storageColorScheme == null || storageColorScheme == 'Auto') {
-        document.addEventListener('DOMContentLoaded', () => {
-            window.matchMedia("(prefers-color-scheme: dark)").addEventListener('change', switchDarkMode)
-        })
-    } else if (storageColorScheme == "Light") {
-        element.firstElementChild.classList.remove('fa-adjust')
-        element.firstElementChild.setAttribute("data-icon", 'sun')
-        element.firstElementChild.classList.add('fa-sun')
-    } else if (storageColorScheme == "Dark") {
-        element.firstElementChild.classList.remove('fa-adjust')
-        element.firstElementChild.setAttribute("data-icon", 'moon')
-        element.firstElementChild.classList.add('fa-moon')
-    }
-
-    document.addEventListener('DOMContentLoaded', () => {
-        getcolorscheme();
-        switchBurger();
-    });
-</script>
-
-<script>
-    window.addEventListener('DOMContentLoaded', (event) => {
-        new PagefindUI({
-            element: "#search",
-            showSubResults: false ,
-            pageSize: 3,
-            showImages: false,
-            bundlePath: "/posts/pagefind/",
-            showEmptyFilters: false,
-            translations: {
-                zero_results: ""
-            },
-        });
-    });
-</script>
 </div>
     </header>
-    <main class="grow pt-16">
-        <div class="pl-scrollbar">
-          <div class="mx-auto w-full max-w-screen-xl lg:px-4 xl:px-8">
-  <article class="prose mx-6 my-8">
-  <h1>Posts</h1>
-  
-</article>
-
-  <div class="bg-secondary-bg rounded px-6" data-pagefind-ignore>
-    <div class="overflow-hidden divide-y">
-  
-  <div class="py-6">
-    <div class="flex flex-col-reverse lg:flex-row justify-between">
-  
-  <div class="w-full ">
-    <div class="prose">
-  <a href="../../../posts/org-clock/" class="no-underline">
-    <h3 class="mt-0">Org Clock</h3>
-  </a>
-  
-    org mode 可以记录您在特定任务中花费了多长时间，最终通过统计结果来进行分析回顾，对于时间管理有需求的专业人士这是很棒的功能。
-
-  
-
-  
-    <div
-  class="text-tertiary-text not-prose mt-2 flex flex-row flex-wrap items-center"
->
-  <div class="me-6 my-2">
-    <i class="fas fa-calendar me-1"></i>
-    <span
-      >2024-04-06</span
-    >
-  </div>
-  <div class="me-6 my-2">
-    <i class="fas fa-clock me-1"></i>
-    <span>2 min read</span>
-  </div>
-
-  
-
-  
-</div>
-
-  
-</div>
-
-  </div>
-
-  
-</div>
-  </div>
-  
-  <div class="py-6">
-    <div class="flex flex-col-reverse lg:flex-row justify-between">
-  
-  <div class="w-full ">
-    <div class="prose">
-  <a href="../../../posts/deferredresult-%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97/" class="no-underline">
-    <h3 class="mt-0">DeferredResult 使用指南</h3>
-  </a>
-  
-    DeferredResult 是 Spring MVC 提供的异步 HTTP 响应机制。Controller 方法可以先返回一个「占位结果」，在稍后的任意线程中再调用 setResult() 完成真正的 HTTP 响应。
-适用于「请求发起快、结果产出慢」的场景：等待第三方回调、消息队列响应、长轮询、跨服务异步通知等。HTTP 请求线程只负责「注册等待 &#43; 触发业务」，真正的响应在异步事件到达后再写出。
-
-  
-
-  
-    <div
-  class="text-tertiary-text not-prose mt-2 flex flex-row flex-wrap items-center"
->
-  <div class="me-6 my-2">
-    <i class="fas fa-calendar me-1"></i>
-    <span
-      >2024-02-19</span
-    >
-  </div>
-  <div class="me-6 my-2">
-    <i class="fas fa-clock me-1"></i>
-    <span>4 min read</span>
-  </div>
-
-  
-
-  
-</div>
-
-  
-</div>
-
-  </div>
-
-  
-</div>
-  </div>
-  
-  <div class="py-6">
-    <div class="flex flex-col-reverse lg:flex-row justify-between">
-  
-  <div class="w-full ">
-    <div class="prose">
-  <a href="../../../posts/python-env/" class="no-underline">
-    <h3 class="mt-0">Python Version Management &amp; Virtual Environments</h3>
-  </a>
-  
-    Installing multiple Python versions on the same machine, isolating project dependencies, and understanding how import works.
-
-  
-
-  
-    <div
-  class="text-tertiary-text not-prose mt-2 flex flex-row flex-wrap items-center"
->
-  <div class="me-6 my-2">
-    <i class="fas fa-calendar me-1"></i>
-    <span
-      >2024-01-20</span
-    >
-  </div>
-  <div class="me-6 my-2">
-    <i class="fas fa-clock me-1"></i>
-    <span>4 min read</span>
-  </div>
-
-  
-
-  
-</div>
-
-  
-</div>
-
-  </div>
-
-  
-</div>
-  </div>
-  
-  <div class="py-6">
-    <div class="flex flex-col-reverse lg:flex-row justify-between">
-  
-  <div class="w-full ">
-    <div class="prose">
-  <a href="../../../posts/python-basic-useage-inneoemacs/" class="no-underline">
-    <h3 class="mt-0">Python Basic Useage Inneoemacs</h3>
-  </a>
-  
-    I don’t use python much, but I still record the useful information.
-
-  
-
-  
-    <div
-  class="text-tertiary-text not-prose mt-2 flex flex-row flex-wrap items-center"
->
-  <div class="me-6 my-2">
-    <i class="fas fa-calendar me-1"></i>
-    <span
-      >2023-12-01</span
-    >
-  </div>
-  <div class="me-6 my-2">
-    <i class="fas fa-clock me-1"></i>
-    <span>3 min read</span>
-  </div>
-
-  
-
-  
-</div>
-
-  
-</div>
-
-  </div>
-
-  
-</div>
-  </div>
-  
-  <div class="py-6">
-    <div class="flex flex-col-reverse lg:flex-row justify-between">
-  
-  <div class="w-full ">
-    <div class="prose">
-  <a href="../../../posts/windows-autohotkey-setting/" class="no-underline">
-    <h3 class="mt-0">Windows Autohotkey Setting</h3>
-  </a>
-  
-    autohotkey 在 windows 上改键的神器. 借此可以实现在 macos 下与 karabiner-Elements 同样的效果.
-
-  
-
-  
-    <div
-  class="text-tertiary-text not-prose mt-2 flex flex-row flex-wrap items-center"
->
-  <div class="me-6 my-2">
-    <i class="fas fa-calendar me-1"></i>
-    <span
-      >2023-10-27</span
-    >
-  </div>
-  <div class="me-6 my-2">
-    <i class="fas fa-clock me-1"></i>
-    <span>1 min read</span>
-  </div>
-
-  
-
-  
-</div>
-
-  
-</div>
-
-  </div>
-
-  
-</div>
-  </div>
-  
-  <div class="py-6">
-    <div class="flex flex-col-reverse lg:flex-row justify-between">
-  
-  <div class="w-full ">
-    <div class="prose">
-  <a href="../../../posts/maven-%E9%A1%B9%E7%9B%AE%E9%AA%A8%E6%9E%B6/" class="no-underline">
-    <h3 class="mt-0">Maven 项目骨架</h3>
-  </a>
-  
-    项目初期如何快速搭建符合规范、便于定制的项目结构, 相信这是大家一直在追求的. 所幸 Maven 提供了 archetypes 插件可满足这一诉求.
-
-  
-
-  
-    <div
-  class="text-tertiary-text not-prose mt-2 flex flex-row flex-wrap items-center"
->
-  <div class="me-6 my-2">
-    <i class="fas fa-calendar me-1"></i>
-    <span
-      >2023-10-22</span
-    >
-  </div>
-  <div class="me-6 my-2">
-    <i class="fas fa-clock me-1"></i>
-    <span>2 min read</span>
-  </div>
-
-  
-
-  
-</div>
-
-  
-</div>
-
-  </div>
-
-  
-</div>
-  </div>
-  
-  <div class="py-6">
-    <div class="flex flex-col-reverse lg:flex-row justify-between">
-  
-  <div class="w-full ">
-    <div class="prose">
-  <a href="../../../posts/%E5%9C%A8neo-emacs%E4%B8%AD%E5%88%B6%E4%BD%9C%E8%A1%A8%E6%A0%BC%E5%92%8C%E7%BB%98%E5%9B%BE/" class="no-underline">
-    <h3 class="mt-0">在neo Emacs中制作表格和绘图</h3>
-  </a>
-  
-    在Neo Emacs中制作表格和绘图可极大激发我们的生产力, 除了使用PlantUML、D2、dot graphviz等绘图工具外, 可以将 org table 与 gnuplot 结合形成强大的绘制统计报表的需求, 进行各类汇总报告分析.
-
-  
-
-  
-    <div
-  class="text-tertiary-text not-prose mt-2 flex flex-row flex-wrap items-center"
->
-  <div class="me-6 my-2">
-    <i class="fas fa-calendar me-1"></i>
-    <span
-      >2023-10-20</span
-    >
-  </div>
-  <div class="me-6 my-2">
-    <i class="fas fa-clock me-1"></i>
-    <span>3 min read</span>
-  </div>
-
-  
-
-  
-</div>
-
-  
-</div>
-
-  </div>
-
-  
-</div>
-  </div>
-  
-  <div class="py-6">
-    <div class="flex flex-col-reverse lg:flex-row justify-between">
-  
-  <div class="w-full ">
-    <div class="prose">
-  <a href="../../../posts/clickhouse-tutorial/" class="no-underline">
-    <h3 class="mt-0">Clickhouse Tutorial</h3>
-  </a>
-  
-    clickhouse 可用于联机分析OLAP的列式数据库管理系统. 定位与OLAP离线数据处理,相比于OLTP在线事务处理,clickhouse更关注于海量数据的计算分析, 关注的是数据的吞吐、查询速度、计算性能等指标.
-
-  
-
-  
-    <div
-  class="text-tertiary-text not-prose mt-2 flex flex-row flex-wrap items-center"
->
-  <div class="me-6 my-2">
-    <i class="fas fa-calendar me-1"></i>
-    <span
-      >2023-10-18</span
-    >
-  </div>
-  <div class="me-6 my-2">
-    <i class="fas fa-clock me-1"></i>
-    <span>4 min read</span>
-  </div>
-
-  
-
-  
-</div>
-
-  
-</div>
-
-  </div>
-
-  
-</div>
-  </div>
-  
-  <div class="py-6">
-    <div class="flex flex-col-reverse lg:flex-row justify-between">
-  
-  <div class="w-full ">
-    <div class="prose">
-  <a href="../../../posts/elasticsearch-part1/" class="no-underline">
-    <h3 class="mt-0">ElasticSearch Part1</h3>
-  </a>
-  
-    最近几年elastic推出了elastic lisence, elastic 认证以对 elastic 的实操性考察难度而闻名. But, 我认为这证明了他们对人才市场挖掘的雄心.
-
-  
-
-  
-    <div
-  class="text-tertiary-text not-prose mt-2 flex flex-row flex-wrap items-center"
->
-  <div class="me-6 my-2">
-    <i class="fas fa-calendar me-1"></i>
-    <span
-      >2023-09-13</span
-    >
-  </div>
-  <div class="me-6 my-2">
-    <i class="fas fa-clock me-1"></i>
-    <span>5 min read</span>
-  </div>
-
-  
-
-  
-</div>
-
-  
-</div>
-
-  </div>
-
-  
-</div>
-  </div>
-  
-  <div class="py-6">
-    <div class="flex flex-col-reverse lg:flex-row justify-between">
-  
-  <div class="w-full ">
-    <div class="prose">
-  <a href="../../../posts/vimiumc/" class="no-underline">
-    <h3 class="mt-0">VimiumC</h3>
-  </a>
-  
-    Vimium C 解决了在 Chrome 中使用 Vimium 部分页面不生效的问题, 让全键盘流变得更加丝滑.
-
-  
-
-  
-    <div
-  class="text-tertiary-text not-prose mt-2 flex flex-row flex-wrap items-center"
->
-  <div class="me-6 my-2">
-    <i class="fas fa-calendar me-1"></i>
-    <span
-      >2023-09-07</span
-    >
-  </div>
-  <div class="me-6 my-2">
-    <i class="fas fa-clock me-1"></i>
-    <span>2 min read</span>
-  </div>
-
-  
-
-  
-</div>
-
-  
-</div>
-
-  </div>
-
-  
-</div>
-  </div>
-  
-</div>
-
-
-  </div>
-  
-    <ul class="pagination pagination-default">
-      <li class="page-item">
-        <a href="../../../posts/" aria-label="First" class="page-link" role="button"><span aria-hidden="true">&laquo;&laquo;</span></a>
+    <main id="main" class="site-main">
+        <div class="container site-main__inner"><div class="list" data-pagefind-ignore>
+    <header class="list-head">
+      <h1 class="list-head__title">文章</h1>
+      <p class="list-head__line">57 篇，按时间倒序。</p>
+    </header>
+
+    <ol class="post-list">
+      <li class="post-row">
+        <a class="post-row__link" href="/posts/emacs-wechat-msg-count/">
+          <time class="post-row__date" datetime="2024-10-05">2024.10.05</time>
+          <span class="post-row__title">emacs 同步微信消息数量</span>
+          <span class="post-row__meta">1 分钟</span>
+          <span class="post-row__line">使用 emacs 由于太专注了，往往容易漏掉微信的消息。 如果能在 emacs 中显示微信的消息数量那就太棒了</span>
+        </a>
       </li>
-      <li class="page-item">
-        <a href="../../../posts/page/3/" aria-label="Previous" class="page-link" role="button"><span aria-hidden="true">&laquo;</span></a>
+      <li class="post-row">
+        <a class="post-row__link" href="/posts/emacs-patches/">
+          <time class="post-row__date" datetime="2024-09-08">2024.09.08</time>
+          <span class="post-row__title">Emacs Patches</span>
+          <span class="post-row__meta">4 分钟</span>
+          <span class="post-row__line">Some emacs features need to be implement with patches. let’s make a …</span>
+        </a>
       </li>
-      <li class="page-item">
-        <a href="../../../posts/page/2/" aria-label="Page 2" class="page-link" role="button">2</a>
+      <li class="post-row">
+        <a class="post-row__link" href="/posts/yolo-v8/">
+          <time class="post-row__date" datetime="2024-08-07">2024.08.07</time>
+          <span class="post-row__title">Yolo V8</span>
+          <span class="post-row__meta">2 分钟</span>
+          <span class="post-row__line">Ultralytics YOLOv8 和 Darknet 是与 YOLO（You Only Look Once）目标检测模型相关的两个不同实现。 …</span>
+        </a>
       </li>
-      <li class="page-item">
-        <a href="../../../posts/page/3/" aria-label="Page 3" class="page-link" role="button">3</a>
+      <li class="post-row">
+        <a class="post-row__link" href="/posts/h2-usage/">
+          <time class="post-row__date" datetime="2024-07-02">2024.07.02</time>
+          <span class="post-row__title">H2 Usage</span>
+          <span class="post-row__meta">2 分钟</span>
+          <span class="post-row__line">h2 features are Very fast, open source, JDBC API, Embedded and server …</span>
+        </a>
       </li>
-      <li class="page-item active">
-        <a aria-current="page" aria-label="Page 4" class="page-link" role="button">4</a>
+      <li class="post-row">
+        <a class="post-row__link" href="/posts/sentinel-usage/">
+          <time class="post-row__date" datetime="2024-06-29">2024.06.29</time>
+          <span class="post-row__title">Sentinel Usage</span>
+          <span class="post-row__meta">7 分钟</span>
+          <span class="post-row__line">Sentinel 是阿里巴巴开源的面向分布式服务架构的 流量防护 组件。它以流量为切入点，从 流量控制、熔断降级、系统负载保护 等多个维度保障服 …</span>
+        </a>
       </li>
-      <li class="page-item">
-        <a href="../../../posts/page/5/" aria-label="Page 5" class="page-link" role="button">5</a>
+      <li class="post-row">
+        <a class="post-row__link" href="/posts/ftp-resume-transfer/">
+          <time class="post-row__date" datetime="2024-06-25">2024.06.25</time>
+          <span class="post-row__title">Ftp Resume Transfer</span>
+          <span class="post-row__meta">2 分钟</span>
+          <span class="post-row__line">Resumable transfer significantly improves the efficiency of file …</span>
+        </a>
       </li>
-      <li class="page-item">
-        <a href="../../../posts/page/6/" aria-label="Page 6" class="page-link" role="button">6</a>
+      <li class="post-row">
+        <a class="post-row__link" href="/posts/emacs-tramp/">
+          <time class="post-row__date" datetime="2024-06-13">2024.06.13</time>
+          <span class="post-row__title">Emacs Tramp</span>
+          <span class="post-row__meta">3 分钟</span>
+          <span class="post-row__line">这是使用 emacs 替代 shell 客户端的绝佳方案。在Emacs中，“tramp” 是一个系统级的文件访问工具，用于通过网络或各种连接方式 …</span>
+        </a>
       </li>
-      <li class="page-item">
-        <a href="../../../posts/page/5/" aria-label="Next" class="page-link" role="button"><span aria-hidden="true">&raquo;</span></a>
-      </li>
-      <li class="page-item">
-        <a href="../../../posts/page/6/" aria-label="Last" class="page-link" role="button"><span aria-hidden="true">&raquo;&raquo;</span></a>
-      </li>
-    </ul>
+    </ol>
 
-          </div>
+    
+<nav class="pagination-nav" aria-label="分页">
+  <ul class="pagination">
+    <li><a href="/posts/page/3/" rel="prev">上一页</a></li>
+    <li><a href="/posts/">1</a></li>
+    <li><a href="/posts/page/2/">2</a></li>
+    <li><a href="/posts/page/3/">3</a></li>
+    <li class="active"><span aria-current="page">4</span></li>
+    <li><a href="/posts/page/5/">5</a></li>
+    <li><a href="/posts/page/6/">6</a></li>
+    <li><a href="/posts/page/7/">7</a></li>
+    <li><a href="/posts/page/8/">8</a></li>
+    <li><a href="/posts/page/9/">9</a></li>
+    <li><a href="/posts/page/5/" rel="next">下一页</a></li>
+  </ul>
+</nav>
+
+  </div>
+
         </div>
       
     </main>
-    <footer class="pl-scrollbar">
-      <div class="mx-auto w-full max-w-screen-xl"><div class="text-center p-6 pin-b">
-    <p class="text-sm text-tertiary-text">&copy; 2026 sincebyte
- &middot;  Powered by the Neo-Emacs</p>
+    <footer class="site-foot" data-pagefind-ignore>
+      <div class="container"><div class="site-foot__inner">
+  <ul class="site-foot__links">
+    <li><a href="/posts/">Posts</a></li>
+    <li><a href="/tags/">Tags</a></li>
+    <li><a href="/about/">About</a></li>
+    <li><a href="https://github.com/sincebyte" rel="me">GitHub</a></li>
+    <li><a href="/index.xml">RSS</a></li>
+  </ul>
+  <p class="site-foot__legal"><span>&copy; 2026 sincebyte
+</span><span>由 Neo-Emacs 写作</span></p>
 </div>
 </div>
     </footer>
